@@ -1,0 +1,113 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Live operations</p>
+    <h1>MSK Overview Dashboard</h1>
+    <p class="page-subtitle">Claims flow, pathway demand, and pre-authorisation pressure.</p>
+  </div>
+  <div class="header-actions">
+    <span class="status-pill">
+      <span class="status-dot"></span>
+      Data refreshed today
+    </span>
+  </div>
+</section>
+
+<ng-container *ngIf="stats; else loading">
+  <div class="hero-grid">
+    <div class="command-panel">
+      <div class="panel-topline">
+        <span>Open claims</span>
+        <a routerLink="/claims">View breakdown</a>
+      </div>
+      <div class="hero-metric">{{ stats.totalOpenClaims | number }}</div>
+      <div class="split-bar" aria-label="Claims split by pathway">
+        <span class="split-abc" [style.width.%]="abcShare"></span>
+        <span class="split-pmi" [style.width.%]="pmiShare"></span>
+        <span class="split-pending" [style.width.%]="pendingShare"></span>
+      </div>
+      <div class="metric-row">
+        <span class="text-abc"><strong>{{ abcShare }}%</strong> ABC pathway</span>
+        <span class="text-pmi"><strong>{{ pmiShare }}%</strong> PMI pathway</span>
+        <span class="text-pending"><strong>{{ pendingShare }}%</strong> Pending Assignation</span>
+      </div>
+    </div>
+
+    <div class="risk-panel">
+      <p class="eyebrow">Pre-authorisation queue</p>
+      <div class="risk-value">{{ preAuthTotal | number }}</div>
+      <div class="risk-grid">
+        <div>
+          <span>New</span>
+          <strong>{{ stats.awaitingPreAuthNew | number }}</strong>
+        </div>
+        <div>
+          <span>Existing</span>
+          <strong>{{ stats.awaitingPreAuthExisting | number }}</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card stat-card-clickable" routerLink="/abc-pathway">
+      <div class="stat-label">ABC Pathway</div>
+      <div class="stat-value">{{ stats.abcPathwayCount | number }}</div>
+      <div class="stat-meta">{{ abcShare }}% of open claims</div>
+    </div>
+    <div class="stat-card stat-card-clickable" routerLink="/pmi-hospital">
+      <div class="stat-label">PMI Pathway</div>
+      <div class="stat-value">{{ stats.pmiPathwayCount | number }}</div>
+      <div class="stat-meta">{{ pmiShare }}% of open claims</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">7 Day Claims Received</div>
+      <div class="stat-value">{{ latestTrend?.claimsThrough | number }}</div>
+      <div class="stat-meta">Newest historical window</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">7 Day Declines</div>
+      <div class="stat-value">{{ latestTrend?.declinedReferrals | number }}</div>
+      <div class="stat-meta">Referral leakage watch</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <div class="card-title">Historical Views</div>
+        <p class="card-subtitle">Claims received and declined referrals across recent windows.</p>
+      </div>
+      <span class="badge badge-neutral">Last 120 days</span>
+    </div>
+    <div class="table-shell">
+      <table>
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th>Declined Referrals</th>
+            <th>Claims Received</th>
+            <th>Decline Rate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let trend of trends">
+            <td><strong>Last {{ trend.days }} Days</strong></td>
+            <td>{{ trend.declinedReferrals | number }}</td>
+            <td>{{ trend.claimsThrough | number }}</td>
+            <td>
+              <span class="badge badge-warning">
+                {{ trend.declinedReferrals / trend.claimsThrough | percent: '1.1-1' }}
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</ng-container>
+
+<ng-template #loading>
+  <div class="card">
+    <p>Loading MSK Operations Data...</p>
+  </div>
+</ng-template>

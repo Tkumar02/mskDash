@@ -1,0 +1,4628 @@
+[
+  {
+    "memberNumber": "MBR-2001",
+    "claimNumber": "CLM-8001",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Osteoarthritis, Controlled Hypertension",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-12",
+      "triageDate": "2026-01-18",
+      "listingDate": "2026-03-22",
+      "daysOnWaitlist": 74,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Physiotherapy",
+        "date": "2026-02-05",
+        "outcome": "Minimal relief; restricted range of motion"
+      },
+      {
+        "treatment": "Steroid Injection",
+        "date": "2026-03-01",
+        "outcome": "Pain returned after 3 weeks"
+      }
+    ],
+    "daysWaiting": 143,
+    "presentingComplaint": "Severe Osteoarthritis, Controlled Hypertension",
+    "hospital": "Hospital A",
+    "awaiting": "procedure",
+    "procedureName": "Total Knee Replacement",
+    "claim": "closed",
+    "openedDate": "2026-06-02",
+    "closedDate": "2026-06-03",
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Total Knee Replacement",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 46,
+      "gender": "Female",
+      "bmi": 28.2,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 21,
+      "eq5d": 0.01,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2002",
+    "claimNumber": "CLM-8002",
+    "pathway": "ABC",
+    "medicalHistory": "Avascular Necrosis, Type 2 Diabetes",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-20",
+      "triageDate": "2026-02-25",
+      "listingDate": "2026-05-02",
+      "daysOnWaitlist": 33,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Patient-led Delay"
+    },
+    "estimatedCosts": 10200,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Fluoroscopic Guided Hip Injection",
+        "date": "2026-03-15",
+        "outcome": "Diagnostic value only; structural failure"
+      }
+    ],
+    "daysWaiting": 104,
+    "presentingComplaint": "Avascular Necrosis, Type 2 Diabetes",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-06-02",
+    "closedDate": "2026-06-03",
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 25,
+      "gender": "Female",
+      "bmi": 24,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 28,
+      "eq5d": 0.78,
+      "painVas": 2
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2003",
+    "claimNumber": "CLM-8003",
+    "pathway": "PMI",
+    "medicalHistory": "Medial Meniscus Tear (Acute Sport Injury)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-04-10",
+      "triageDate": "2026-04-14",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 1100,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "MRI Knee Scan",
+        "date": "2026-04-28",
+        "outcome": "Complex tear of posterior horn identified"
+      }
+    ],
+    "daysWaiting": 55,
+    "presentingComplaint": "Medial Meniscus Tear (Acute Sport Injury)",
+    "hospital": "City General Hospital",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-06-02",
+    "closedDate": "2026-06-03",
+    "referralSource": "Self Referral",
+    "demographics": {
+      "age": 30,
+      "gender": "Female",
+      "bmi": 34.6,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 21,
+      "eq5d": 0.52,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2004",
+    "claimNumber": "CLM-8004",
+    "pathway": "ABC",
+    "medicalHistory": "Femoroacetabular Impingement (FAI), Labral Tear",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-05",
+      "triageDate": "2026-01-10",
+      "listingDate": "2026-03-01",
+      "daysOnWaitlist": 95,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 5400,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Targeted Gluteal Physiotherapy",
+        "date": "2026-01-25",
+        "outcome": "Persistent catching and deep groin pain"
+      }
+    ],
+    "daysWaiting": 150,
+    "presentingComplaint": "Femoroacetabular Impingement (FAI), Labral Tear",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-06-02",
+    "closedDate": "2026-06-03",
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 35,
+      "gender": "Female",
+      "bmi": 27.8,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 33,
+      "eq5d": 0.13,
+      "painVas": 2
+    },
+    "jointSite": "Hip",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2005",
+    "claimNumber": "CLM-8005",
+    "pathway": "PMI",
+    "medicalHistory": "Bilateral Gonarthrosis, Mild Asthma, Hypercholesterolemia",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2025-11-15",
+      "triageDate": "2025-11-20",
+      "listingDate": "2026-02-10",
+      "daysOnWaitlist": 114,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9800,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Total Knee Replacement",
+        "date": "2026-05-28",
+        "outcome": "Successful component positioning; mobilizing well"
+      }
+    ],
+    "daysWaiting": 194,
+    "presentingComplaint": "Bilateral Gonarthrosis, Mild Asthma, Hypercholesterolemia",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-06-02",
+    "closedDate": "2026-06-03",
+    "referralSource": "NHS",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 54,
+      "gender": "Male",
+      "bmi": 34.3,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 15,
+      "eq5d": 0.14,
+      "painVas": 5
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2006",
+    "claimNumber": "CLM-8006",
+    "pathway": "ABC",
+    "medicalHistory": "Isolated Medial Compartment Osteoarthritis",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-11",
+      "triageDate": "2026-02-15",
+      "listingDate": "2026-04-18",
+      "daysOnWaitlist": 47,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 8200,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Unloader Knee Bracing",
+        "date": "2026-03-01",
+        "outcome": "Temporary relief but altered gait pattern causing ankle pain"
+      }
+    ],
+    "daysWaiting": 113,
+    "presentingComplaint": "Isolated Medial Compartment Osteoarthritis",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-02-11",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 68,
+      "gender": "Female",
+      "bmi": 20.9,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.68,
+      "painVas": 8
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2007",
+    "claimNumber": "CLM-8007",
+    "pathway": "PMI",
+    "medicalHistory": "Aseptic Loosening of Hip Prosthesis (Primary 2014), Osteoporosis",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-20",
+      "triageDate": "2026-01-24",
+      "listingDate": "2026-05-11",
+      "daysOnWaitlist": 24,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Delayed Diagnostic Sign-off"
+    },
+    "estimatedCosts": 15500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "MARS MRI & Joint Aspiration",
+        "date": "2026-04-02",
+        "outcome": "No infection detected; clear component migration"
+      }
+    ],
+    "daysWaiting": 135,
+    "presentingComplaint": "Aseptic Loosening of Hip Prosthesis (Primary 2014), Osteoporosis",
+    "hospital": "Hospital B",
+    "awaiting": "procedure",
+    "procedureName": "Revision Hip Arthroplasty",
+    "claim": "open",
+    "openedDate": "2026-01-20",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Revision Hip Arthroplasty",
+    "demographics": {
+      "age": 31,
+      "gender": "Female",
+      "bmi": 21.6,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 21,
+      "eq5d": 0.74,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2008",
+    "claimNumber": "CLM-8008",
+    "pathway": "ABC",
+    "medicalHistory": "Chondromalacia Patellae, Class II Obesity, Mild Depression",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-04",
+      "triageDate": "2026-03-09",
+      "listingDate": "2026-04-20",
+      "daysOnWaitlist": 45,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 3100,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Weight Management Linker Pathway",
+        "date": "2026-03-15",
+        "outcome": "3kg lost; mechanical tracking pain ongoing"
+      }
+    ],
+    "daysWaiting": 92,
+    "presentingComplaint": "Chondromalacia Patellae, Class II Obesity, Mild Depression",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-03-04",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 29,
+      "gender": "Male",
+      "bmi": 33.6,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 24,
+      "eq5d": 0.88,
+      "painVas": 2
+    },
+    "jointSite": "Knee",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2009",
+    "claimNumber": "CLM-8009",
+    "pathway": "PMI",
+    "medicalHistory": "Greater Trochanteric Pain Syndrome (GTPS)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-10",
+      "triageDate": "2026-05-14",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 750,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Shockwave Therapy Sessions",
+        "date": "2026-05-22",
+        "outcome": "Partial response; localized lateral hip pain during sleep"
+      }
+    ],
+    "daysWaiting": 25,
+    "presentingComplaint": "Greater Trochanteric Pain Syndrome (GTPS)",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-05-10",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "demographics": {
+      "age": 57,
+      "gender": "Male",
+      "bmi": 34.6,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.1,
+      "painVas": 3
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2010",
+    "claimNumber": "CLM-8010",
+    "pathway": "ABC",
+    "medicalHistory": "Full Thickness ACL Tear, Minor Medial Collateral Ligament Sprain",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-18",
+      "triageDate": "2026-01-22",
+      "listingDate": "2026-02-28",
+      "daysOnWaitlist": 96,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6200,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Triage Consultation",
+        "date": "2026-05-06",
+        "outcome": "Referred"
+      },
+      {
+        "treatment": "Physiotherapy Initial",
+        "date": "2026-05-16",
+        "outcome": "Ongoing"
+      },
+      {
+        "treatment": "Diagnostic X-Ray",
+        "date": "2026-05-26",
+        "outcome": "Confirmed Alignment"
+      }
+    ],
+    "daysWaiting": 18,
+    "presentingComplaint": "Full Thickness ACL Tear, Minor Medial Collateral Ligament Sprain",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-01-18",
+    "closedDate": "2026-02-05",
+    "referralSource": "Private GP",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 41,
+      "gender": "Female",
+      "bmi": 22,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 16,
+      "eq5d": 0.63,
+      "painVas": 4
+    },
+    "jointSite": "Knee",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2011",
+    "claimNumber": "CLM-8011",
+    "pathway": "PMI",
+    "medicalHistory": "Advanced Coxarthrosis, Mild Gastroesophageal Reflux",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-01",
+      "triageDate": "2026-02-05",
+      "listingDate": "2026-04-12",
+      "daysOnWaitlist": 53,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Oral NSAID Therapy Strategy",
+        "date": "2026-02-20",
+        "outcome": "Discontinued due to gastric upset"
+      }
+    ],
+    "daysWaiting": 123,
+    "presentingComplaint": "Advanced Coxarthrosis, Mild Gastroesophageal Reflux",
+    "hospital": "Hospital A",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-02-01",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 30,
+      "gender": "Female",
+      "bmi": 25.4,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 30,
+      "eq5d": 0.84,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2012",
+    "claimNumber": "CLM-8012",
+    "pathway": "ABC",
+    "medicalHistory": "Patellofemoral Maltracking Syndrome",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-15",
+      "triageDate": "2026-05-19",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 600,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Vastus Medialis Obliquus (VMO) Splint/Taping",
+        "date": "2026-05-28",
+        "outcome": "Initial setup completed; undergoing home exercise tracking"
+      }
+    ],
+    "daysWaiting": 20,
+    "presentingComplaint": "Patellofemoral Maltracking Syndrome",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-05-15",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 48,
+      "gender": "Male",
+      "bmi": 20.9,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 37,
+      "eq5d": 0.56,
+      "painVas": 4
+    },
+    "jointSite": "Knee",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2013",
+    "claimNumber": "CLM-8013",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Gonarthrosis, End-Stage Joint Space Narrowing, Sleep Apnea",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-10",
+      "triageDate": "2026-01-15",
+      "listingDate": "2026-03-20",
+      "daysOnWaitlist": 76,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Intra-articular Cortisone Course",
+        "date": "2026-02-01",
+        "outcome": "Failed to provide relief beyond 10 days"
+      }
+    ],
+    "daysWaiting": 145,
+    "presentingComplaint": "Severe Gonarthrosis, End-Stage Joint Space Narrowing, Sleep Apnea",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Total Knee Replacement",
+    "claim": "open",
+    "openedDate": "2026-01-10",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Total Knee Replacement",
+    "demographics": {
+      "age": 55,
+      "gender": "Female",
+      "bmi": 23.7,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 11,
+      "eq5d": 0.07,
+      "painVas": 9
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2014",
+    "claimNumber": "CLM-8014",
+    "pathway": "ABC",
+    "medicalHistory": "Mixed-type Femoroacetabular Impingement, Early Labral Ossification",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-10",
+      "triageDate": "2026-03-14",
+      "listingDate": "2026-05-18",
+      "daysOnWaitlist": 17,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Missing Pre-authorization Form"
+    },
+    "estimatedCosts": 5900,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Diagnostic Local Anesthetic Block",
+        "date": "2026-04-11",
+        "outcome": "95% abolition of hip pain for 4 hours; path confirmed"
+      }
+    ],
+    "daysWaiting": 86,
+    "presentingComplaint": "Mixed-type Femoroacetabular Impingement, Early Labral Ossification",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-03-10",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 57,
+      "gender": "Male",
+      "bmi": 26.1,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 21,
+      "eq5d": 0.63,
+      "painVas": 8
+    },
+    "jointSite": "Knee",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2015",
+    "claimNumber": "CLM-8015",
+    "pathway": "PMI",
+    "medicalHistory": "Unicompartmental Varus Alignment Osteoarthritis, No Comorbidities",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-15",
+      "triageDate": "2026-02-19",
+      "listingDate": "2026-04-05",
+      "daysOnWaitlist": 60,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 7100,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Biomechanical Bracing Assessment",
+        "date": "2026-03-05",
+        "outcome": "Patient unable to tolerate strap pressures during work"
+      }
+    ],
+    "daysWaiting": 18,
+    "presentingComplaint": "Unicompartmental Varus Alignment Osteoarthritis, No Comorbidities",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "procedureName": "High Tibial Osteotomy",
+    "claim": "closed",
+    "openedDate": "2026-02-15",
+    "closedDate": "2026-03-05",
+    "referralSource": "Self Referral",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 48,
+      "gender": "Male",
+      "bmi": 25.3,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 15,
+      "eq5d": 0.78,
+      "painVas": 7
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2016",
+    "claimNumber": "CLM-8016",
+    "pathway": "ABC",
+    "medicalHistory": "Primary Hip Osteoarthritis, Hypothyroidism",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-28",
+      "triageDate": "2026-03-05",
+      "listingDate": "2026-04-20",
+      "daysOnWaitlist": 45,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10200,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Community Physiotherapy Core Cycle",
+        "date": "2026-03-20",
+        "outcome": "Terminated due to worsening night pain"
+      }
+    ],
+    "daysWaiting": 96,
+    "presentingComplaint": "Primary Hip Osteoarthritis, Hypothyroidism",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-02-28",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 54,
+      "gender": "Female",
+      "bmi": 31.2,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 31,
+      "eq5d": 0.59,
+      "painVas": 7
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2017",
+    "claimNumber": "CLM-8017",
+    "pathway": "PMI",
+    "medicalHistory": "Tricompartmental Osteoarthritis, Mild Varicose Veins",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2025-12-10",
+      "triageDate": "2025-12-15",
+      "listingDate": "2026-03-02",
+      "daysOnWaitlist": 94,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Total Knee Replacement",
+        "date": "2026-05-29",
+        "outcome": "Wound dry; standard tracking parameters achieved"
+      }
+    ],
+    "daysWaiting": 176,
+    "presentingComplaint": "Tricompartmental Osteoarthritis, Mild Varicose Veins",
+    "hospital": "Hospital B",
+    "awaiting": "followup",
+    "claim": "open",
+    "openedDate": "2025-12-10",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "demographics": {
+      "age": 57,
+      "gender": "Female",
+      "bmi": 22.8,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 18,
+      "eq5d": 0.25,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2018",
+    "claimNumber": "CLM-8018",
+    "pathway": "ABC",
+    "medicalHistory": "Patellar Subluxation, Hypermobility Spectrum Variant",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-12",
+      "triageDate": "2026-03-16",
+      "listingDate": "2026-05-01",
+      "daysOnWaitlist": 34,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 3400,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "VMO Selective Neuromuscular Training",
+        "date": "2026-04-01",
+        "outcome": "Lateral tilt persists under structural stress testing"
+      }
+    ],
+    "daysWaiting": 84,
+    "presentingComplaint": "Patellar Subluxation, Hypermobility Spectrum Variant",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-03-12",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 58,
+      "gender": "Male",
+      "bmi": 34.4,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 19,
+      "eq5d": 0.96,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2019",
+    "claimNumber": "CLM-8019",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Secondary Osteoarthritis, Post-Traumatic Acetabular Change",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-30",
+      "triageDate": "2026-02-04",
+      "listingDate": "2026-05-15",
+      "daysOnWaitlist": 20,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Out of Network Referral"
+    },
+    "estimatedCosts": 10800,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Intra-articular Viscosupplement Injection",
+        "date": "2026-03-10",
+        "outcome": "Zero efficacy reported by patient"
+      }
+    ],
+    "daysWaiting": 125,
+    "presentingComplaint": "Severe Secondary Osteoarthritis, Post-Traumatic Acetabular Change",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-01-30",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 48,
+      "gender": "Male",
+      "bmi": 30.3,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 37,
+      "eq5d": 0.71,
+      "painVas": 8
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2020",
+    "claimNumber": "CLM-8020",
+    "pathway": "ABC",
+    "medicalHistory": "Early Coxarthrosis, Class III Obesity, Fatty Liver Disease",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-02",
+      "triageDate": "2026-05-07",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Patient Preference"
+    },
+    "estimatedCosts": 850,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Clinical Consultation",
+        "date": "2026-05-11",
+        "outcome": "Ordered MRI"
+      },
+      {
+        "treatment": "Diagnostic MRI Scan",
+        "date": "2026-05-21",
+        "outcome": "Clear"
+      }
+    ],
+    "daysWaiting": 18,
+    "presentingComplaint": "Early Coxarthrosis, Class III Obesity, Fatty Liver Disease",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-05-02",
+    "closedDate": "2026-05-20",
+    "referralSource": "NHS",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 51,
+      "gender": "Female",
+      "bmi": 27.9,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 15,
+      "eq5d": 0.21,
+      "painVas": 6
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2021",
+    "claimNumber": "CLM-8021",
+    "pathway": "PMI",
+    "medicalHistory": "High-Grade Avulsion Tendinopathy near Ischial Tuberosity",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-18",
+      "triageDate": "2026-02-22",
+      "listingDate": "2026-04-10",
+      "daysOnWaitlist": 55,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 5600,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Eccentric Strengthening Cycle",
+        "date": "2026-03-01",
+        "outcome": "Inability to sit comfortably; functional deficit worsening"
+      }
+    ],
+    "daysWaiting": 106,
+    "presentingComplaint": "High-Grade Avulsion Tendinopathy near Ischial Tuberosity",
+    "hospital": "Hospital A",
+    "awaiting": "procedure",
+    "procedureName": "Proximal Hamstring Repair",
+    "claim": "open",
+    "openedDate": "2026-02-18",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Proximal Hamstring Repair",
+    "demographics": {
+      "age": 47,
+      "gender": "Male",
+      "bmi": 28.4,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 24,
+      "eq5d": 0.69,
+      "painVas": 5
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2022",
+    "claimNumber": "CLM-8022",
+    "pathway": "ABC",
+    "medicalHistory": "Severe Patellofemoral Instability, Recurrent Dislocations",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-14",
+      "triageDate": "2026-01-20",
+      "listingDate": "2026-03-15",
+      "daysOnWaitlist": 81,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 7900,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Custom Stabilizing Knee Orthosis",
+        "date": "2026-02-01",
+        "outcome": "Third breakthrough subluxation occurred during normal gait"
+      }
+    ],
+    "daysWaiting": 141,
+    "presentingComplaint": "Severe Patellofemoral Instability, Recurrent Dislocations",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-01-14",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 73,
+      "gender": "Female",
+      "bmi": 23.1,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 15,
+      "eq5d": 0.84,
+      "painVas": 8
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2023",
+    "claimNumber": "CLM-8023",
+    "pathway": "PMI",
+    "medicalHistory": "End-stage Gonarthrosis, Chronic Kidney Disease (Stage 2)",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-20",
+      "triageDate": "2026-03-25",
+      "listingDate": "2026-05-20",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Intra-articular Triamcinolone Injection",
+        "date": "2026-04-10",
+        "outcome": "Zero pain relief achieved"
+      }
+    ],
+    "daysWaiting": 76,
+    "presentingComplaint": "End-stage Gonarthrosis, Chronic Kidney Disease (Stage 2)",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Total Knee Replacement",
+    "claim": "open",
+    "openedDate": "2026-03-20",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "Total Knee Replacement",
+    "demographics": {
+      "age": 41,
+      "gender": "Female",
+      "bmi": 28.2,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 17,
+      "eq5d": 0.69,
+      "painVas": 6
+    },
+    "jointSite": "Spine",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2024",
+    "claimNumber": "CLM-8024",
+    "pathway": "ABC",
+    "medicalHistory": "Hip Osteoarthritis, Mild Osteopenia",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-05",
+      "triageDate": "2026-02-10",
+      "listingDate": "2026-04-14",
+      "daysOnWaitlist": 51,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10200,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Structured Aquatic Exercise Program",
+        "date": "2026-03-01",
+        "outcome": "Severe restriction in internal rotation continues"
+      }
+    ],
+    "daysWaiting": 119,
+    "presentingComplaint": "Hip Osteoarthritis, Mild Osteopenia",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-02-05",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 29,
+      "gender": "Female",
+      "bmi": 30.3,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 16,
+      "eq5d": 0.55,
+      "painVas": 7
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2025",
+    "claimNumber": "CLM-8025",
+    "pathway": "PMI",
+    "medicalHistory": "Pes Anserine Bursitis, Early Medial Joint Line Sclerosis",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-18",
+      "triageDate": "2026-05-22",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 500,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Localized Ultrasound Guided Aspiration",
+        "date": "2026-05-29",
+        "outcome": "Mild regression of fluid pocket noted"
+      }
+    ],
+    "daysWaiting": 11,
+    "presentingComplaint": "Pes Anserine Bursitis, Early Medial Joint Line Sclerosis",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-05-18",
+    "closedDate": "2026-05-29",
+    "referralSource": "Private GP",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 38,
+      "gender": "Male",
+      "bmi": 27.4,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 32,
+      "eq5d": 0.4,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2026",
+    "claimNumber": "CLM-8026",
+    "pathway": "ABC",
+    "medicalHistory": "Acetabular Dysplasia, No Pre-existing Osteoarthritis",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-22",
+      "triageDate": "2026-01-26",
+      "listingDate": "2026-03-12",
+      "daysOnWaitlist": 84,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 13100,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "3D CT Pelvic Reconstruction Planning",
+        "date": "2026-02-15",
+        "outcome": "Deficient anterior coverage structural metrics mapped"
+      }
+    ],
+    "daysWaiting": 133,
+    "presentingComplaint": "Acetabular Dysplasia, No Pre-existing Osteoarthritis",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-01-22",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 55,
+      "gender": "Female",
+      "bmi": 33.3,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 29,
+      "eq5d": 0.42,
+      "painVas": 3
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2027",
+    "claimNumber": "CLM-8027",
+    "pathway": "PMI",
+    "medicalHistory": "Rheumatoid Arthritis, Severe Joint Erosion, GFR 55",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-11",
+      "triageDate": "2026-02-15",
+      "listingDate": "2026-04-02",
+      "daysOnWaitlist": 63,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Biologic DMARD Modification Sequence",
+        "date": "2026-03-01",
+        "outcome": "Systemic flare managed; stable window achieved"
+      }
+    ],
+    "daysWaiting": 113,
+    "presentingComplaint": "Rheumatoid Arthritis, Severe Joint Erosion, GFR 55",
+    "hospital": "Hospital B",
+    "awaiting": "procedure",
+    "procedureName": "Total Knee Replacement",
+    "claim": "open",
+    "openedDate": "2026-02-11",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Total Knee Replacement",
+    "demographics": {
+      "age": 48,
+      "gender": "Male",
+      "bmi": 28,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 25,
+      "eq5d": 0.18,
+      "painVas": 8
+    },
+    "jointSite": "Hip",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2028",
+    "claimNumber": "CLM-8028",
+    "pathway": "ABC",
+    "medicalHistory": "Advanced Coxarthrosis, History of Smoking (Quit)",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2025-12-01",
+      "triageDate": "2025-12-05",
+      "listingDate": "2026-02-20",
+      "daysOnWaitlist": 104,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10200,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Total Hip Replacement",
+        "date": "2026-06-01",
+        "outcome": "Completed; independent transfers achieved with crutches"
+      }
+    ],
+    "daysWaiting": 185,
+    "presentingComplaint": "Advanced Coxarthrosis, History of Smoking (Quit)",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2025-12-01",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 41,
+      "gender": "Female",
+      "bmi": 31.5,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 24,
+      "eq5d": 0.29,
+      "painVas": 6
+    },
+    "jointSite": "Hip",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2029",
+    "claimNumber": "CLM-8029",
+    "pathway": "PMI",
+    "medicalHistory": "Medial Patellar Plica Friction Syndrome",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-04-02",
+      "triageDate": "2026-04-06",
+      "listingDate": "2026-05-19",
+      "daysOnWaitlist": 16,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 2950,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Targeted Cortisone Infiltration",
+        "date": "2026-04-25",
+        "outcome": "Pain tracking pseudo-locking returned on rapid flexion"
+      }
+    ],
+    "daysWaiting": 63,
+    "presentingComplaint": "Medial Patellar Plica Friction Syndrome",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "procedure",
+    "procedureName": "Plica Excision",
+    "claim": "open",
+    "openedDate": "2026-04-02",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "Plica Excision",
+    "demographics": {
+      "age": 34,
+      "gender": "Male",
+      "bmi": 21.4,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 31,
+      "eq5d": 0.53,
+      "painVas": 3
+    },
+    "jointSite": "Knee",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2030",
+    "claimNumber": "CLM-8030",
+    "pathway": "ABC",
+    "medicalHistory": "Full Thickness Abductor Tendon Tear, Post-Menopausal Osteoporosis",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-24",
+      "triageDate": "2026-02-28",
+      "listingDate": "2026-04-12",
+      "daysOnWaitlist": 53,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6300,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Triage Consultation",
+        "date": "2026-05-06",
+        "outcome": "Referred"
+      },
+      {
+        "treatment": "Physiotherapy Initial",
+        "date": "2026-05-16",
+        "outcome": "Ongoing"
+      },
+      {
+        "treatment": "Diagnostic X-Ray",
+        "date": "2026-05-26",
+        "outcome": "Confirmed Alignment"
+      }
+    ],
+    "daysWaiting": 19,
+    "presentingComplaint": "Full Thickness Abductor Tendon Tear, Post-Menopausal Osteoporosis",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-02-24",
+    "closedDate": "2026-03-15",
+    "referralSource": "Self Referral",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 51,
+      "gender": "Female",
+      "bmi": 25.9,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 10,
+      "eq5d": 0.88,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2031",
+    "claimNumber": "CLM-8031",
+    "pathway": "PMI",
+    "medicalHistory": "Early Knee Osteoarthritis, Chronic Lumbar Radiculopathy",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-20",
+      "triageDate": "2026-05-24",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 550,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Initial MSK Mechanics Triaging",
+        "date": "2026-06-02",
+        "outcome": "Differentiating knee joint pain vs referred L4 nerve root compression"
+      }
+    ],
+    "daysWaiting": 15,
+    "presentingComplaint": "Early Knee Osteoarthritis, Chronic Lumbar Radiculopathy",
+    "hospital": "Hospital A",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-05-20",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "demographics": {
+      "age": 45,
+      "gender": "Female",
+      "bmi": 34.4,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 28,
+      "eq5d": 0.69,
+      "painVas": 2
+    },
+    "jointSite": "Knee",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2032",
+    "claimNumber": "CLM-8032",
+    "pathway": "ABC",
+    "medicalHistory": "Post-Meniscectomy Syndrome (Prior Total Lateral Meniscectomy 2023)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-10",
+      "triageDate": "2026-01-15",
+      "listingDate": "2026-02-20",
+      "daysOnWaitlist": 104,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 14000,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "MRI Structural Sizing Matrix",
+        "date": "2026-02-02",
+        "outcome": "Anatomically matched donor allograft block cleared"
+      }
+    ],
+    "daysWaiting": 145,
+    "presentingComplaint": "Post-Meniscectomy Syndrome (Prior Total Lateral Meniscectomy 2023)",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-01-10",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 53,
+      "gender": "Male",
+      "bmi": 25.8,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 32,
+      "eq5d": 0.34,
+      "painVas": 5
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2033",
+    "claimNumber": "CLM-8033",
+    "pathway": "PMI",
+    "medicalHistory": "Systemic Lupus Erythematosus (SLE), Secondary Hip Osteonecrosis",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-19",
+      "triageDate": "2026-02-23",
+      "listingDate": "2026-04-18",
+      "daysOnWaitlist": 47,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10800,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Rheumatologic Perioperative Evaluation",
+        "date": "2026-03-28",
+        "outcome": "Cleared for surgery under dedicated stress-dose steroid protocol"
+      }
+    ],
+    "daysWaiting": 105,
+    "presentingComplaint": "Systemic Lupus Erythematosus (SLE), Secondary Hip Osteonecrosis",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-02-19",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 31,
+      "gender": "Male",
+      "bmi": 25,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 16,
+      "eq5d": 0.12,
+      "painVas": 2
+    },
+    "jointSite": "Hip",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2034",
+    "claimNumber": "CLM-8034",
+    "pathway": "ABC",
+    "medicalHistory": "Large Focal Cartilage Defect (Lateral Femoral Condyle)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-01",
+      "triageDate": "2026-03-05",
+      "listingDate": "2026-05-02",
+      "daysOnWaitlist": 33,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 12500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Stage 1 Diagnostic & Harvest Arthroscopy",
+        "date": "2026-05-15",
+        "outcome": "Cartilage specimen sent successfully for cell line culture"
+      }
+    ],
+    "daysWaiting": 95,
+    "presentingComplaint": "Large Focal Cartilage Defect (Lateral Femoral Condyle)",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-03-01",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 60,
+      "gender": "Female",
+      "bmi": 34.5,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 23,
+      "eq5d": 0.41,
+      "painVas": 6
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2035",
+    "claimNumber": "CLM-8035",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Osteoarthritis, Peripheral Vascular Disease (PVD)",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-15",
+      "triageDate": "2026-01-20",
+      "listingDate": "2026-03-10",
+      "daysOnWaitlist": 86,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9900,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Arterial Doppler Lower Limb Tracking",
+        "date": "2026-02-18",
+        "outcome": "Distal perfusion confirmed sufficient for postoperative wound healing"
+      }
+    ],
+    "daysWaiting": 34,
+    "presentingComplaint": "Severe Osteoarthritis, Peripheral Vascular Disease (PVD)",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "procedureName": "Total Knee Replacement",
+    "claim": "closed",
+    "openedDate": "2026-01-15",
+    "closedDate": "2026-02-18",
+    "referralSource": "NHS",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 63,
+      "gender": "Female",
+      "bmi": 34.6,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 27,
+      "eq5d": 0.45,
+      "painVas": 4
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2036",
+    "claimNumber": "CLM-8036",
+    "pathway": "ABC",
+    "medicalHistory": "Piriformis Syndrome, Lumbar Facet Arthropathy",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-12",
+      "triageDate": "2026-05-16",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 550,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Deep Kinetic Tissue Mobilisation",
+        "date": "2026-05-28",
+        "outcome": "Sciatic notch structural provocation pain unchanged"
+      }
+    ],
+    "daysWaiting": 23,
+    "presentingComplaint": "Piriformis Syndrome, Lumbar Facet Arthropathy",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-05-12",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 48,
+      "gender": "Female",
+      "bmi": 21.5,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 14,
+      "eq5d": 0.9,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2037",
+    "claimNumber": "CLM-8037",
+    "pathway": "PMI",
+    "medicalHistory": "Lateral Compartment Degeneration, Pronounced Valgus Malalignment",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-28",
+      "triageDate": "2026-03-04",
+      "listingDate": "2026-04-15",
+      "daysOnWaitlist": 51,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 8500,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Full Weight Bearing Alignment EOS Run",
+        "date": "2026-03-20",
+        "outcome": "8-degree mechanical valgus axis mapped across right femur"
+      }
+    ],
+    "daysWaiting": 96,
+    "presentingComplaint": "Lateral Compartment Degeneration, Pronounced Valgus Malalignment",
+    "hospital": "Hospital B",
+    "awaiting": "procedure",
+    "procedureName": "Distal Femoral Osteotomy",
+    "claim": "open",
+    "openedDate": "2026-02-28",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Distal Femoral Osteotomy",
+    "demographics": {
+      "age": 40,
+      "gender": "Female",
+      "bmi": 21.3,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 13,
+      "eq5d": 0.9,
+      "painVas": 4
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2038",
+    "claimNumber": "CLM-8038",
+    "pathway": "ABC",
+    "medicalHistory": "Baker's Cyst (Recurrent), Chronic Synovial Effusion",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-04-01",
+      "triageDate": "2026-04-05",
+      "listingDate": "2026-05-12",
+      "daysOnWaitlist": 23,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Delayed Diagnostic Sign-off"
+    },
+    "estimatedCosts": 2800,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Ultrasound Guided Aspiration and Fluid Drainage",
+        "date": "2026-04-20",
+        "outcome": "Rapid fluid re-accumulation with extreme posterior tightness"
+      }
+    ],
+    "daysWaiting": 64,
+    "presentingComplaint": "Baker's Cyst (Recurrent), Chronic Synovial Effusion",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-04-01",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 71,
+      "gender": "Female",
+      "bmi": 31.8,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 15,
+      "eq5d": 0.96,
+      "painVas": 9
+    },
+    "jointSite": "Hip",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2039",
+    "claimNumber": "CLM-8039",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Hip Dysplasia Segmental Change, Controlled Angina",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-20",
+      "triageDate": "2026-01-25",
+      "listingDate": "2026-03-14",
+      "daysOnWaitlist": 82,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11300,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Fluoroscopic Corticosteroid Joint Placement",
+        "date": "2026-02-10",
+        "outcome": "Diagnostic relief only; structural mobility tracking zeroed"
+      }
+    ],
+    "daysWaiting": 135,
+    "presentingComplaint": "Severe Hip Dysplasia Segmental Change, Controlled Angina",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-01-20",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 64,
+      "gender": "Female",
+      "bmi": 34.1,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 20,
+      "eq5d": 0.34,
+      "painVas": 9
+    },
+    "jointSite": "Knee",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2040",
+    "claimNumber": "CLM-8040",
+    "pathway": "ABC",
+    "medicalHistory": "Refractory IT Band Friction Syndrome, Repetitive Microtrauma",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-04",
+      "triageDate": "2026-03-08",
+      "listingDate": "2026-04-22",
+      "daysOnWaitlist": 43,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 2900,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Specialist Consultation",
+        "date": "2026-05-16",
+        "outcome": "Recommended Physio"
+      },
+      {
+        "treatment": "Physiotherapy Rehabilitation",
+        "date": "2026-05-31",
+        "outcome": "Improved"
+      }
+    ],
+    "daysWaiting": 21,
+    "presentingComplaint": "Refractory IT Band Friction Syndrome, Repetitive Microtrauma",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-03-04",
+    "closedDate": "2026-03-25",
+    "referralSource": "Private GP",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 43,
+      "gender": "Female",
+      "bmi": 23.1,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 29,
+      "eq5d": 0.05,
+      "painVas": 9
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2041",
+    "claimNumber": "CLM-8041",
+    "pathway": "PMI",
+    "medicalHistory": "Osteoarthritis, Moderate Varus Alignment",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2025-12-15",
+      "triageDate": "2025-12-20",
+      "listingDate": "2026-03-05",
+      "daysOnWaitlist": 91,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Total Knee Replacement",
+        "date": "2026-06-02",
+        "outcome": "Discharged post-op day 2; independent mobilization verified"
+      }
+    ],
+    "daysWaiting": 171,
+    "presentingComplaint": "Osteoarthritis, Moderate Varus Alignment",
+    "hospital": "Hospital A",
+    "awaiting": "followup",
+    "claim": "open",
+    "openedDate": "2025-12-15",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "demographics": {
+      "age": 37,
+      "gender": "Male",
+      "bmi": 21.8,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 11,
+      "eq5d": 0.22,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2042",
+    "claimNumber": "CLM-8042",
+    "pathway": "ABC",
+    "medicalHistory": "Charcot Joint Neurogenic Arthropathy, Advanced Neuropathy",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-22",
+      "triageDate": "2026-03-26",
+      "listingDate": "2026-05-20",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Missing Pre-authorization Form"
+    },
+    "estimatedCosts": 12000,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Custom Total Contact Orthosis Setup",
+        "date": "2026-04-15",
+        "outcome": "Rapid osteolytic structural destruction ongoing"
+      }
+    ],
+    "daysWaiting": 74,
+    "presentingComplaint": "Charcot Joint Neurogenic Arthropathy, Advanced Neuropathy",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-03-22",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 56,
+      "gender": "Male",
+      "bmi": 29,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 31,
+      "eq5d": 0.15,
+      "painVas": 2
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2043",
+    "claimNumber": "CLM-8043",
+    "pathway": "PMI",
+    "medicalHistory": "High-Grade Partial Patellar Tendon Rupture, NSAID Induced Gastritis",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-10",
+      "triageDate": "2026-02-14",
+      "listingDate": "2026-03-30",
+      "daysOnWaitlist": 66,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 4200,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "PRP Autologous Blood Matrix Injection",
+        "date": "2026-03-02",
+        "outcome": "Failed to show consolidation on repeat ultrasound tracking"
+      }
+    ],
+    "daysWaiting": 114,
+    "presentingComplaint": "High-Grade Partial Patellar Tendon Rupture, NSAID Induced Gastritis",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Patellar Tendon Repair",
+    "claim": "open",
+    "openedDate": "2026-02-10",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Patellar Tendon Repair",
+    "demographics": {
+      "age": 43,
+      "gender": "Female",
+      "bmi": 31.1,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 20,
+      "eq5d": 0.03,
+      "painVas": 3
+    },
+    "jointSite": "Hip",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2044",
+    "claimNumber": "CLM-8044",
+    "pathway": "ABC",
+    "medicalHistory": "Osteitis Pubis, Associated Adductor Longus Strain",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-19",
+      "triageDate": "2026-05-22",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 800,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Pelvic Girdle Stabilization Regimen",
+        "date": "2026-05-30",
+        "outcome": "Adductor origins remain highly tender on physical mapping"
+      }
+    ],
+    "daysWaiting": 16,
+    "presentingComplaint": "Osteitis Pubis, Associated Adductor Longus Strain",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-05-19",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 72,
+      "gender": "Female",
+      "bmi": 32.4,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 32,
+      "eq5d": 0.54,
+      "painVas": 4
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2045",
+    "claimNumber": "CLM-8045",
+    "pathway": "PMI",
+    "medicalHistory": "Paget's Disease affecting Proximal Tibia, Class II Obesity",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-30",
+      "triageDate": "2026-02-04",
+      "listingDate": "2026-04-01",
+      "daysOnWaitlist": 64,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11000,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Intravenous Bisphosphonate Cycle",
+        "date": "2026-02-22",
+        "outcome": "Alkaline phosphatase activity stabilized successfully"
+      }
+    ],
+    "daysWaiting": 23,
+    "presentingComplaint": "Paget's Disease affecting Proximal Tibia, Class II Obesity",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "procedureName": "Total Knee Replacement",
+    "claim": "closed",
+    "openedDate": "2026-01-30",
+    "closedDate": "2026-02-22",
+    "referralSource": "Self Referral",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 40,
+      "gender": "Female",
+      "bmi": 22.6,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 36,
+      "eq5d": 0.65,
+      "painVas": 5
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2046",
+    "claimNumber": "CLM-8046",
+    "pathway": "ABC",
+    "medicalHistory": "Pigmented Villonodular Synovitis (PVNS)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-12",
+      "triageDate": "2026-02-16",
+      "listingDate": "2026-04-20",
+      "daysOnWaitlist": 45,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6900,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Contrast Enhanced MRI Matrix Mapping",
+        "date": "2026-03-18",
+        "outcome": "Nodular synovial overgrowth tracking confirmed across joint space"
+      }
+    ],
+    "daysWaiting": 112,
+    "presentingComplaint": "Pigmented Villonodular Synovitis (PVNS)",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-02-12",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 39,
+      "gender": "Female",
+      "bmi": 31.6,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 19,
+      "eq5d": 0.39,
+      "painVas": 7
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2047",
+    "claimNumber": "CLM-8047",
+    "pathway": "PMI",
+    "medicalHistory": "Ankylosing Spondylitis, Severe Spinopelvic Structural Rigidity",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-25",
+      "triageDate": "2026-03-29",
+      "listingDate": "2026-05-15",
+      "daysOnWaitlist": 20,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11200,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Anti-TNF Alpha Dosage Synchronization",
+        "date": "2026-04-12",
+        "outcome": "Systemic inflammatory tracking parameters optimization verified"
+      }
+    ],
+    "daysWaiting": 71,
+    "presentingComplaint": "Ankylosing Spondylitis, Severe Spinopelvic Structural Rigidity",
+    "hospital": "Hospital B",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-03-25",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 42,
+      "gender": "Male",
+      "bmi": 34.5,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 34,
+      "eq5d": 0.16,
+      "painVas": 8
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2048",
+    "claimNumber": "CLM-8048",
+    "pathway": "ABC",
+    "medicalHistory": "Synovial Chondromatosis, Recurrent Effusion Cycle",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-18",
+      "triageDate": "2026-01-22",
+      "listingDate": "2026-03-10",
+      "daysOnWaitlist": 86,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 4100,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "High Resolution Digital Knee Radiography",
+        "date": "2026-02-14",
+        "outcome": "Multiple small loose intra-articular calcified densities visualized"
+      }
+    ],
+    "daysWaiting": 137,
+    "presentingComplaint": "Synovial Chondromatosis, Recurrent Effusion Cycle",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-01-18",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 64,
+      "gender": "Female",
+      "bmi": 31.4,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 33,
+      "eq5d": 0.06,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2049",
+    "claimNumber": "CLM-8049",
+    "pathway": "PMI",
+    "medicalHistory": "Meralgia Paresthetica (LFCN Compression)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-14",
+      "triageDate": "2026-05-18",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 720,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Diagnostic Infiltration / Local Nerve Block",
+        "date": "2026-05-26",
+        "outcome": "Sensory parameter map confirmed; focal dysesthesia resolving temporary"
+      }
+    ],
+    "daysWaiting": 21,
+    "presentingComplaint": "Meralgia Paresthetica (LFCN Compression)",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-05-14",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "demographics": {
+      "age": 62,
+      "gender": "Male",
+      "bmi": 27.1,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 30,
+      "eq5d": 0.37,
+      "painVas": 4
+    },
+    "jointSite": "Knee",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2050",
+    "claimNumber": "CLM-8050",
+    "pathway": "ABC",
+    "medicalHistory": "Osteochondritis Dissecans (OCD) Unstable Joint Defect",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-01",
+      "triageDate": "2026-02-05",
+      "listingDate": "2026-03-20",
+      "daysOnWaitlist": 76,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11800,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Completed Physiotherapy Course",
+        "date": "2026-05-26",
+        "outcome": "Full Recovery"
+      }
+    ],
+    "daysWaiting": 0,
+    "presentingComplaint": "Osteochondritis Dissecans (OCD) Unstable Joint Defect",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-02-01",
+    "closedDate": "2025-05-12",
+    "referralSource": "NHS",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 61,
+      "gender": "Male",
+      "bmi": 25.4,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 39,
+      "eq5d": 0.94,
+      "painVas": 7
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2051",
+    "claimNumber": "CLM-8051",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Left Knee Osteoarthritis, Chronic Heart Failure (NYHA Class I)",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-22",
+      "triageDate": "2026-01-28",
+      "listingDate": "2026-03-25",
+      "daysOnWaitlist": 71,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Viscosupplementation Strategy",
+        "date": "2026-02-14",
+        "outcome": "No objective functional or structural improvement noted"
+      }
+    ],
+    "daysWaiting": 133,
+    "presentingComplaint": "Severe Left Knee Osteoarthritis, Chronic Heart Failure (NYHA Class I)",
+    "hospital": "Hospital A",
+    "awaiting": "procedure",
+    "procedureName": "Total Knee Replacement",
+    "claim": "open",
+    "openedDate": "2026-01-22",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Total Knee Replacement",
+    "demographics": {
+      "age": 58,
+      "gender": "Female",
+      "bmi": 25.9,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 32,
+      "eq5d": 0.44,
+      "painVas": 2
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2052",
+    "claimNumber": "CLM-8052",
+    "pathway": "ABC",
+    "medicalHistory": "Isolated Medial Compartment Knee Arthritis, Varus Deformity",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-15",
+      "triageDate": "2026-03-19",
+      "listingDate": "2026-05-10",
+      "daysOnWaitlist": 25,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 7100,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Biomechanical Unloader Bracing",
+        "date": "2026-04-02",
+        "outcome": "Severe skin tracking irritation; compliance failure"
+      }
+    ],
+    "daysWaiting": 81,
+    "presentingComplaint": "Isolated Medial Compartment Knee Arthritis, Varus Deformity",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-03-15",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 63,
+      "gender": "Female",
+      "bmi": 33.1,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 11,
+      "eq5d": 1,
+      "painVas": 8
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2053",
+    "claimNumber": "CLM-8053",
+    "pathway": "PMI",
+    "medicalHistory": "Severe Hip Dysplasia, Secondary Osteoarthritis, Class II Obesity",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-08",
+      "triageDate": "2026-01-12",
+      "listingDate": "2026-02-28",
+      "daysOnWaitlist": 96,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11300,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Intra-articular Cortisone under Fluoroscopy",
+        "date": "2026-01-26",
+        "outcome": "Diagnostic value only; relief faded within 14 days"
+      }
+    ],
+    "daysWaiting": 147,
+    "presentingComplaint": "Severe Hip Dysplasia, Secondary Osteoarthritis, Class II Obesity",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-01-08",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 40,
+      "gender": "Female",
+      "bmi": 23.7,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 29,
+      "eq5d": 0.11,
+      "painVas": 3
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2054",
+    "claimNumber": "CLM-8054",
+    "pathway": "ABC",
+    "medicalHistory": "Pre-patellar Bursitis (Chronic Recurrent Housemaid's Knee)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-10",
+      "triageDate": "2026-05-14",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 500,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Bursal Aspiration & Compression Routine",
+        "date": "2026-05-22",
+        "outcome": "Fluid pocket tracking returned post physical load"
+      }
+    ],
+    "daysWaiting": 25,
+    "presentingComplaint": "Pre-patellar Bursitis (Chronic Recurrent Housemaid's Knee)",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-05-10",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 66,
+      "gender": "Female",
+      "bmi": 21.2,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 36,
+      "eq5d": 0.24,
+      "painVas": 3
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2055",
+    "claimNumber": "CLM-8055",
+    "pathway": "PMI",
+    "medicalHistory": "Femoroacetabular Impingement (FAI), Labral Tear",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-18",
+      "triageDate": "2026-02-22",
+      "listingDate": "2026-04-05",
+      "daysOnWaitlist": 60,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 5400,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Targeted Gluteal/Core Stability Protocol",
+        "date": "2026-03-05",
+        "outcome": "Persistent tracking catching and deep internal groin pain"
+      }
+    ],
+    "daysWaiting": 15,
+    "presentingComplaint": "Femoroacetabular Impingement (FAI), Labral Tear",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "procedureName": "Hip Arthroscopy",
+    "claim": "closed",
+    "openedDate": "2026-02-18",
+    "closedDate": "2026-03-05",
+    "referralSource": "Private GP",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 68,
+      "gender": "Male",
+      "bmi": 22.1,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 17,
+      "eq5d": 0.41,
+      "painVas": 5
+    },
+    "jointSite": "Knee",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2056",
+    "claimNumber": "CLM-8056",
+    "pathway": "ABC",
+    "medicalHistory": "Bilateral Gonarthrosis, Mild Asthma, Class II Obesity",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-12",
+      "triageDate": "2026-01-16",
+      "listingDate": "2026-03-10",
+      "daysOnWaitlist": 86,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Patient-led Delay"
+    },
+    "estimatedCosts": 9800,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Weight Optimization Core Pathway",
+        "date": "2026-02-01",
+        "outcome": "Dropped 4kg; structural knee deformity tracking unchanged"
+      }
+    ],
+    "daysWaiting": 143,
+    "presentingComplaint": "Bilateral Gonarthrosis, Mild Asthma, Class II Obesity",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-01-12",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 38,
+      "gender": "Female",
+      "bmi": 30.5,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 23,
+      "eq5d": 0.86,
+      "painVas": 3
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2057",
+    "claimNumber": "CLM-8057",
+    "pathway": "PMI",
+    "medicalHistory": "Advanced Right Coxarthrosis, Hypercholesterolemia",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2025-11-20",
+      "triageDate": "2025-11-25",
+      "listingDate": "2026-02-10",
+      "daysOnWaitlist": 114,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10200,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Total Hip Replacement",
+        "date": "2026-06-01",
+        "outcome": "Completed; transferring to domestic tracking care environment"
+      }
+    ],
+    "daysWaiting": 196,
+    "presentingComplaint": "Advanced Right Coxarthrosis, Hypercholesterolemia",
+    "hospital": "Hospital B",
+    "awaiting": "followup",
+    "claim": "open",
+    "openedDate": "2025-11-20",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "demographics": {
+      "age": 70,
+      "gender": "Male",
+      "bmi": 24.6,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 13,
+      "eq5d": 0.15,
+      "painVas": 5
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2058",
+    "claimNumber": "CLM-8058",
+    "pathway": "ABC",
+    "medicalHistory": "Aseptic Loosening of TKR (Primary 2017), Type 2 Diabetes",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-01",
+      "triageDate": "2026-03-05",
+      "listingDate": "2026-05-15",
+      "daysOnWaitlist": 20,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Delayed Diagnostic Sign-off"
+    },
+    "estimatedCosts": 14500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Joint Fluid Aspiration and X-Ray Matrix",
+        "date": "2026-04-12",
+        "outcome": "Negative for structural infection; component migration mapped"
+      }
+    ],
+    "daysWaiting": 95,
+    "presentingComplaint": "Aseptic Loosening of TKR (Primary 2017), Type 2 Diabetes",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-03-01",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 39,
+      "gender": "Female",
+      "bmi": 26.7,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.83,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2059",
+    "claimNumber": "CLM-8059",
+    "pathway": "PMI",
+    "medicalHistory": "Full Thickness Tear of Anterior Cruciate Ligament",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-15",
+      "triageDate": "2026-01-20",
+      "listingDate": "2026-02-25",
+      "daysOnWaitlist": 99,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6200,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Pre-operative Range-of-Motion Rehabilitation",
+        "date": "2026-02-05",
+        "outcome": "Extension achieved; multi-directional rotatory instability present"
+      }
+    ],
+    "daysWaiting": 140,
+    "presentingComplaint": "Full Thickness Tear of Anterior Cruciate Ligament",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "procedure",
+    "procedureName": "ACL Reconstruction",
+    "claim": "open",
+    "openedDate": "2026-01-15",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "ACL Reconstruction",
+    "demographics": {
+      "age": 43,
+      "gender": "Male",
+      "bmi": 31.6,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 18,
+      "eq5d": 0.34,
+      "painVas": 8
+    },
+    "jointSite": "Hip",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2060",
+    "claimNumber": "CLM-8060",
+    "pathway": "ABC",
+    "medicalHistory": "Greater Trochanteric Pain Syndrome (Left Hip Bursitis)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-18",
+      "triageDate": "2026-05-22",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 750,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Specialist Consultation",
+        "date": "2026-05-16",
+        "outcome": "Recommended Physio"
+      },
+      {
+        "treatment": "Physiotherapy Rehabilitation",
+        "date": "2026-05-31",
+        "outcome": "Improved"
+      }
+    ],
+    "daysWaiting": 11,
+    "presentingComplaint": "Greater Trochanteric Pain Syndrome (Left Hip Bursitis)",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-05-18",
+    "closedDate": "2026-05-29",
+    "referralSource": "Self Referral",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 25,
+      "gender": "Female",
+      "bmi": 30.7,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 30,
+      "eq5d": 0.61,
+      "painVas": 8
+    },
+    "jointSite": "Knee",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2061",
+    "claimNumber": "CLM-8061",
+    "pathway": "PMI",
+    "medicalHistory": "Isolated Medial Compartment Disease, Varus Deformity Tracking",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-20",
+      "triageDate": "2026-02-24",
+      "listingDate": "2026-04-12",
+      "daysOnWaitlist": 53,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 8200,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Biomechanical Realignment Brace Track",
+        "date": "2026-03-10",
+        "outcome": "Temporary relief but skin allergy truncated consistency"
+      }
+    ],
+    "daysWaiting": 104,
+    "presentingComplaint": "Isolated Medial Compartment Disease, Varus Deformity Tracking",
+    "hospital": "Hospital A",
+    "awaiting": "procedure",
+    "procedureName": "Partial Knee Arthroplasty",
+    "claim": "open",
+    "openedDate": "2026-02-20",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Partial Knee Arthroplasty",
+    "demographics": {
+      "age": 48,
+      "gender": "Female",
+      "bmi": 20.4,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 39,
+      "eq5d": 0.3,
+      "painVas": 3
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2062",
+    "claimNumber": "CLM-8062",
+    "pathway": "ABC",
+    "medicalHistory": "Patellofemoral Maltracking, Hypermobility Manifestation",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-28",
+      "triageDate": "2026-02-02",
+      "listingDate": "2026-03-18",
+      "daysOnWaitlist": 78,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 3400,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "VMO Neuromuscular Kinetic Re-education",
+        "date": "2026-02-18",
+        "outcome": "Lateral subluxation pattern persists on manual provocation"
+      }
+    ],
+    "daysWaiting": 127,
+    "presentingComplaint": "Patellofemoral Maltracking, Hypermobility Manifestation",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-01-28",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 58,
+      "gender": "Female",
+      "bmi": 31,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 24,
+      "eq5d": 0.43,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2063",
+    "claimNumber": "CLM-8063",
+    "pathway": "PMI",
+    "medicalHistory": "Advanced Primary Osteoarthritis, Mild Hypertension",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-24",
+      "triageDate": "2026-03-28",
+      "listingDate": "2026-05-12",
+      "daysOnWaitlist": 23,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Out of Network Referral"
+    },
+    "estimatedCosts": 10500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Corticosteroid Hip Joint Infusion",
+        "date": "2026-04-15",
+        "outcome": "No objective functional mitigation achieved"
+      }
+    ],
+    "daysWaiting": 72,
+    "presentingComplaint": "Advanced Primary Osteoarthritis, Mild Hypertension",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-03-24",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 58,
+      "gender": "Female",
+      "bmi": 20.5,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 37,
+      "eq5d": 0.99,
+      "painVas": 7
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2064",
+    "claimNumber": "CLM-8064",
+    "pathway": "ABC",
+    "medicalHistory": "Early Knee Arthritis, Class II Obesity, Sleep Apnea Syndrome",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-20",
+      "triageDate": "2026-05-24",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": false,
+      "nonComplianceReason": "Patient Preference"
+    },
+    "estimatedCosts": 850,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Hydrotherapy Stratified Integration Cycle",
+        "date": "2026-05-30",
+        "outcome": "Assigned to conservative weight structural buffer pipeline"
+      }
+    ],
+    "daysWaiting": 15,
+    "presentingComplaint": "Early Knee Arthritis, Class II Obesity, Sleep Apnea Syndrome",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-05-20",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 73,
+      "gender": "Female",
+      "bmi": 30,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 27,
+      "eq5d": 0.73,
+      "painVas": 4
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2065",
+    "claimNumber": "CLM-8065",
+    "pathway": "PMI",
+    "medicalHistory": "Ischial Tuberosity Full Insertion Tear Pattern, No Comorbidities",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-12",
+      "triageDate": "2026-02-16",
+      "listingDate": "2026-04-01",
+      "daysOnWaitlist": 64,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 5600,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Eccentric Kinetic Loading Arrays",
+        "date": "2026-03-02",
+        "outcome": "Mechanical gait integrity failing due to intense sit pain"
+      }
+    ],
+    "daysWaiting": 18,
+    "presentingComplaint": "Ischial Tuberosity Full Insertion Tear Pattern, No Comorbidities",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "procedureName": "Proximal Hamstring Repair",
+    "claim": "closed",
+    "openedDate": "2026-02-12",
+    "closedDate": "2026-03-02",
+    "referralSource": "NHS",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 53,
+      "gender": "Male",
+      "bmi": 29.1,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.97,
+      "painVas": 6
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2066",
+    "claimNumber": "CLM-8066",
+    "pathway": "ABC",
+    "medicalHistory": "Structural Patellofemoral Dislocation Recurrence Deformity",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-08",
+      "triageDate": "2026-01-14",
+      "listingDate": "2026-03-10",
+      "daysOnWaitlist": 86,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 7900,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Dynamic Knee Realignment Orthosis Setup",
+        "date": "2026-02-04",
+        "outcome": "Functional subluxation breakthrough verified on load validation"
+      }
+    ],
+    "daysWaiting": 147,
+    "presentingComplaint": "Structural Patellofemoral Dislocation Recurrence Deformity",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-01-08",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 27,
+      "gender": "Female",
+      "bmi": 29.6,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 34,
+      "eq5d": 0.62,
+      "painVas": 4
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2067",
+    "claimNumber": "CLM-8067",
+    "pathway": "PMI",
+    "medicalHistory": "Medial Patellar Plica Structural Impingement Syndrome",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-04-10",
+      "triageDate": "2026-04-14",
+      "listingDate": "2026-05-20",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 2950,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Targeted Intra-Plica Cortisone Therapy",
+        "date": "2026-04-28",
+        "outcome": "Pseudo-locking structural tracking interference returned"
+      }
+    ],
+    "daysWaiting": 55,
+    "presentingComplaint": "Medial Patellar Plica Structural Impingement Syndrome",
+    "hospital": "Hospital B",
+    "awaiting": "procedure",
+    "procedureName": "Plica Excision",
+    "claim": "open",
+    "openedDate": "2026-04-10",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Plica Excision",
+    "demographics": {
+      "age": 36,
+      "gender": "Female",
+      "bmi": 31.5,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 16,
+      "eq5d": 0.39,
+      "painVas": 6
+    },
+    "jointSite": "Hip",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2068",
+    "claimNumber": "CLM-8068",
+    "pathway": "ABC",
+    "medicalHistory": "Symptomatic Acetabular Dysplasia, Borderline Structural Congruence",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-20",
+      "triageDate": "2026-01-24",
+      "listingDate": "2026-03-05",
+      "daysOnWaitlist": 91,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 13100,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Volumetric Pelvic 3D-CT Slicing Protocol",
+        "date": "2026-02-12",
+        "outcome": "Deficient anterolateral weight bearing coverage confirmed"
+      }
+    ],
+    "daysWaiting": 135,
+    "presentingComplaint": "Symptomatic Acetabular Dysplasia, Borderline Structural Congruence",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-01-20",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 40,
+      "gender": "Female",
+      "bmi": 30.5,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 25,
+      "eq5d": 0.62,
+      "painVas": 5
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2069",
+    "claimNumber": "CLM-8069",
+    "pathway": "PMI",
+    "medicalHistory": "Seropositive Rheumatoid Arthritis, Advanced Destruction, GFR 58",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-05",
+      "triageDate": "2026-02-10",
+      "listingDate": "2026-03-28",
+      "daysOnWaitlist": 68,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Biologic Immunomodulation Calibration Cycle",
+        "date": "2026-02-24",
+        "outcome": "Rheumatoid systemic response normalized for perioperative safety window"
+      }
+    ],
+    "daysWaiting": 119,
+    "presentingComplaint": "Seropositive Rheumatoid Arthritis, Advanced Destruction, GFR 58",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "procedure",
+    "procedureName": "Total Knee Replacement",
+    "claim": "open",
+    "openedDate": "2026-02-05",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "procedureAwaiting": "Total Knee Replacement",
+    "demographics": {
+      "age": 47,
+      "gender": "Female",
+      "bmi": 25.6,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 39,
+      "eq5d": 0.92,
+      "painVas": 7
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2070",
+    "claimNumber": "CLM-8070",
+    "pathway": "ABC",
+    "medicalHistory": "Bilateral Medial Degeneration, Controlled Essential Hypertension",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2025-12-10",
+      "triageDate": "2025-12-15",
+      "listingDate": "2026-02-24",
+      "daysOnWaitlist": 100,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 9500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Specialist Consultation",
+        "date": "2026-05-16",
+        "outcome": "Recommended Physio"
+      },
+      {
+        "treatment": "Physiotherapy Rehabilitation",
+        "date": "2026-05-31",
+        "outcome": "Improved"
+      }
+    ],
+    "daysWaiting": 175,
+    "presentingComplaint": "Bilateral Medial Degeneration, Controlled Essential Hypertension",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2025-12-10",
+    "closedDate": "2026-06-03",
+    "referralSource": "Private GP",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": true,
+    "demographics": {
+      "age": 29,
+      "gender": "Female",
+      "bmi": 31.3,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 21,
+      "eq5d": 0.87,
+      "painVas": 2
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2071",
+    "claimNumber": "CLM-8071",
+    "pathway": "PMI",
+    "medicalHistory": "Pigmented Villonodular Synovitis (PVNS) Mapping",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-10",
+      "triageDate": "2026-02-14",
+      "listingDate": "2026-04-15",
+      "daysOnWaitlist": 50,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6900,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Contrast Enhanced Targeted MRI Tracking",
+        "date": "2026-03-12",
+        "outcome": "Nodular proliferation localization metrics validated across joint space"
+      }
+    ],
+    "daysWaiting": 114,
+    "presentingComplaint": "Pigmented Villonodular Synovitis (PVNS) Mapping",
+    "hospital": "Hospital A",
+    "awaiting": "procedure",
+    "procedureName": "Hip Synovectomy",
+    "claim": "open",
+    "openedDate": "2026-02-10",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "procedureAwaiting": "Hip Synovectomy",
+    "demographics": {
+      "age": 66,
+      "gender": "Female",
+      "bmi": 22.2,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 34,
+      "eq5d": 0.97,
+      "painVas": 5
+    },
+    "jointSite": "Hip",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2072",
+    "claimNumber": "CLM-8072",
+    "pathway": "ABC",
+    "medicalHistory": "Ankylosing Spondylitis Manifestation, Fixed Pelvic Skeletal Changes",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-03-20",
+      "triageDate": "2026-03-24",
+      "listingDate": "2026-05-10",
+      "daysOnWaitlist": 25,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11200,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "TNF Inhibition Titration Protocol Alignment",
+        "date": "2026-04-05",
+        "outcome": "Serum inflammation markers optimized within target safety parameters"
+      }
+    ],
+    "daysWaiting": 76,
+    "presentingComplaint": "Ankylosing Spondylitis Manifestation, Fixed Pelvic Skeletal Changes",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-03-20",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 72,
+      "gender": "Female",
+      "bmi": 25.7,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 33,
+      "eq5d": 0.08,
+      "painVas": 5
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2073",
+    "claimNumber": "CLM-8073",
+    "pathway": "PMI",
+    "medicalHistory": "Synovial Chondromatosis Calcification Variant",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-12",
+      "triageDate": "2026-01-16",
+      "listingDate": "2026-03-01",
+      "daysOnWaitlist": 95,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 4100,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "High Resolution Bone Definition Imaging",
+        "date": "2026-02-10",
+        "outcome": "Multiple scattered calcified loose structural segments visualized"
+      }
+    ],
+    "daysWaiting": 143,
+    "presentingComplaint": "Synovial Chondromatosis Calcification Variant",
+    "hospital": "City General Hospital",
+    "awaiting": "procedure",
+    "procedureName": "Knee Arthroscopy & Debridement",
+    "claim": "open",
+    "openedDate": "2026-01-12",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Knee Arthroscopy & Debridement",
+    "demographics": {
+      "age": 56,
+      "gender": "Male",
+      "bmi": 25.1,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 26,
+      "eq5d": 0.56,
+      "painVas": 7
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2074",
+    "claimNumber": "CLM-8074",
+    "pathway": "ABC",
+    "medicalHistory": "Meralgia Paresthetica (LFCN Neuropraxia)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-10",
+      "triageDate": "2026-05-14",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 720,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Diagnostic Anesthetic Target Localization Block",
+        "date": "2026-05-22",
+        "outcome": "Transient sensory relief mapping successfully established pathology"
+      }
+    ],
+    "daysWaiting": 25,
+    "presentingComplaint": "Meralgia Paresthetica (LFCN Neuropraxia)",
+    "awaiting": "physio",
+    "claim": "open",
+    "openedDate": "2026-05-10",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 61,
+      "gender": "Male",
+      "bmi": 23.5,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 14,
+      "eq5d": 0.91,
+      "painVas": 4
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-2075",
+    "claimNumber": "CLM-8075",
+    "pathway": "PMI",
+    "medicalHistory": "Osteochondritis Dissecans (OCD) Mechanical Lesion Instability",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-25",
+      "triageDate": "2026-01-30",
+      "listingDate": "2026-03-15",
+      "daysOnWaitlist": 81,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 11800,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Prior Microfracture Failure Evaluation",
+        "date": "2025-04-18",
+        "outcome": "Full localized subchondral bone delamination mapped on MRI scan"
+      }
+    ],
+    "daysWaiting": 0,
+    "presentingComplaint": "Osteochondritis Dissecans (OCD) Mechanical Lesion Instability",
+    "hospital": "Kingsbrook Clinic",
+    "awaiting": "completed",
+    "procedureName": "Osteochondral Allograft",
+    "claim": "closed",
+    "openedDate": "2026-01-25",
+    "closedDate": "2025-04-18",
+    "referralSource": "Self Referral",
+    "closureOutcome": "declined",
+    "demographics": {
+      "age": 55,
+      "gender": "Female",
+      "bmi": 21.4,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.65,
+      "painVas": 7
+    },
+    "jointSite": "Hip",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2076",
+    "claimNumber": "CLM-8076",
+    "pathway": "ABC",
+    "medicalHistory": "Abductor Tendon High-Grade Tear, Osteopenia Tracking",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-20",
+      "triageDate": "2026-02-24",
+      "listingDate": "2026-04-05",
+      "daysOnWaitlist": 60,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6300,
+    "leadSurgeon": {
+      "name": "Dr. Alan Grant",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Corticosteroid Lateral Space Injection Series",
+        "date": "2026-03-12",
+        "outcome": "Trendelenburg drop structural parameter values unmitigated"
+      }
+    ],
+    "daysWaiting": 104,
+    "presentingComplaint": "Abductor Tendon High-Grade Tear, Osteopenia Tracking",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-02-20",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 28,
+      "gender": "Male",
+      "bmi": 34.1,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.83,
+      "painVas": 8
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2077",
+    "claimNumber": "CLM-8077",
+    "pathway": "PMI",
+    "medicalHistory": "Early Frictional Knee Changes, Chronic Lumbar Pain Syndrome",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-18",
+      "triageDate": "2026-05-22",
+      "listingDate": null,
+      "daysOnWaitlist": 0,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 550,
+    "leadSurgeon": {
+      "name": "Dr. John Smith",
+      "specialty": "Physiotherapy",
+      "grade": "Specialist"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Biomechanical Triage Verification Scan",
+        "date": "2026-05-29",
+        "outcome": "Differentiating structural joint locus vs L4 dermatomal tracking patterns"
+      }
+    ],
+    "daysWaiting": 17,
+    "presentingComplaint": "Early Frictional Knee Changes, Chronic Lumbar Pain Syndrome",
+    "hospital": "Hospital B",
+    "awaiting": "consultation",
+    "claim": "open",
+    "openedDate": "2026-05-18",
+    "closedDate": null,
+    "referralSource": "NHS",
+    "demographics": {
+      "age": 41,
+      "gender": "Male",
+      "bmi": 29,
+      "location": "Glasgow"
+    },
+    "clinicalScores": {
+      "oxfordScore": 21,
+      "eq5d": 0.21,
+      "painVas": 3
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-2078",
+    "claimNumber": "CLM-8078",
+    "pathway": "ABC",
+    "medicalHistory": "Post-Meniscectomy Syndrome (Subtotal Lateral Meniscectomy 2023)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-01-08",
+      "triageDate": "2026-01-12",
+      "listingDate": "2026-02-18",
+      "daysOnWaitlist": 106,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 14000,
+    "leadSurgeon": {
+      "name": "Dr. Alistair Cook",
+      "specialty": "Sports Medicine",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Donor Sizing Tissue Matrix Array",
+        "date": "2026-02-02",
+        "outcome": "Allograft compartment mapping geometry successfully authenticated"
+      }
+    ],
+    "daysWaiting": 147,
+    "presentingComplaint": "Post-Meniscectomy Syndrome (Subtotal Lateral Meniscectomy 2023)",
+    "awaiting": "diagnostic",
+    "claim": "open",
+    "openedDate": "2026-01-08",
+    "closedDate": null,
+    "referralSource": "Self Referral",
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 43,
+      "gender": "Female",
+      "bmi": 27.4,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 14,
+      "eq5d": 0.24,
+      "painVas": 2
+    },
+    "jointSite": "Spine",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2079",
+    "claimNumber": "CLM-8079",
+    "pathway": "PMI",
+    "medicalHistory": "SLE Induced Avascular Necrosis of Femoral Head",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-15",
+      "triageDate": "2026-02-19",
+      "listingDate": "2026-04-12",
+      "daysOnWaitlist": 53,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 10800,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Rheumatology Perioperative Drug Alignment",
+        "date": "2026-03-24",
+        "outcome": "Glucocorticoid stress coverage framework synchronized"
+      }
+    ],
+    "daysWaiting": 109,
+    "presentingComplaint": "SLE Induced Avascular Necrosis of Femoral Head",
+    "hospital": "St. Jude's Medical Centre",
+    "awaiting": "procedure",
+    "procedureName": "Total Hip Replacement",
+    "claim": "open",
+    "openedDate": "2026-02-15",
+    "closedDate": null,
+    "referralSource": "Private GP",
+    "procedureAwaiting": "Total Hip Replacement",
+    "demographics": {
+      "age": 56,
+      "gender": "Male",
+      "bmi": 27.2,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 31,
+      "eq5d": 0.67,
+      "painVas": 2
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-2080",
+    "claimNumber": "CLM-8080",
+    "pathway": "ABC",
+    "medicalHistory": "Isolated Full Thickness Defect (Medial Femoral Condyle Geometry)",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-02-24",
+      "triageDate": "2026-02-28",
+      "listingDate": "2026-04-25",
+      "daysOnWaitlist": 40,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 12500,
+    "leadSurgeon": {
+      "name": "Dr. Sarah Connor",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Completed Physiotherapy Course",
+        "date": "2026-05-26",
+        "outcome": "Full Recovery"
+      }
+    ],
+    "daysWaiting": 75,
+    "presentingComplaint": "Isolated Full Thickness Defect (Medial Femoral Condyle Geometry)",
+    "awaiting": "completed",
+    "claim": "closed",
+    "openedDate": "2026-02-24",
+    "closedDate": "2026-05-10",
+    "referralSource": "NHS",
+    "closureOutcome": "completed",
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "demographics": {
+      "age": 74,
+      "gender": "Male",
+      "bmi": 29.3,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 22,
+      "eq5d": 0.94,
+      "painVas": 7
+    },
+    "jointSite": "Spine",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-9000",
+    "claimNumber": "CLM-5000",
+    "pathway": "ABC",
+    "claim": "closed",
+    "openedDate": "2026-05-16",
+    "closedDate": "2026-06-03",
+    "closureOutcome": "declined",
+    "referralSource": "Private GP",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-14",
+      "triageDate": "2026-05-16",
+      "listingDate": null,
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 2000,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Clinical Consultation",
+        "date": "2026-05-11",
+        "outcome": "Ordered MRI"
+      },
+      {
+        "treatment": "Diagnostic MRI Scan",
+        "date": "2026-05-21",
+        "outcome": "Clear"
+      }
+    ],
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 63,
+      "gender": "Male",
+      "bmi": 22.7,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 26,
+      "eq5d": 0.03,
+      "painVas": 4
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-9001",
+    "claimNumber": "CLM-5001",
+    "pathway": "ABC",
+    "claim": "closed",
+    "openedDate": "2026-05-15",
+    "closedDate": "2026-06-02",
+    "closureOutcome": "completed",
+    "referralSource": "NHS",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-13",
+      "triageDate": "2026-05-15",
+      "listingDate": null,
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 2500,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Triage Consultation",
+        "date": "2026-05-06",
+        "outcome": "Referred"
+      },
+      {
+        "treatment": "Physiotherapy Initial",
+        "date": "2026-05-16",
+        "outcome": "Ongoing"
+      },
+      {
+        "treatment": "Diagnostic X-Ray",
+        "date": "2026-05-26",
+        "outcome": "Confirmed Alignment"
+      }
+    ],
+    "abcPathwayComplete": true,
+    "referralIntoPMI": true,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 47,
+      "gender": "Male",
+      "bmi": 31,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 33,
+      "eq5d": 0.16,
+      "painVas": 9
+    },
+    "jointSite": "Knee",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-9002",
+    "claimNumber": "CLM-5002",
+    "pathway": "ABC",
+    "claim": "closed",
+    "openedDate": "2026-05-14",
+    "closedDate": "2026-06-01",
+    "closureOutcome": "completed",
+    "referralSource": "Private GP",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-12",
+      "triageDate": "2026-05-14",
+      "listingDate": null,
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 3000,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Specialist Consultation",
+        "date": "2026-05-16",
+        "outcome": "Recommended Physio"
+      },
+      {
+        "treatment": "Physiotherapy Rehabilitation",
+        "date": "2026-05-31",
+        "outcome": "Improved"
+      }
+    ],
+    "abcPathwayComplete": true,
+    "referralIntoPMI": true,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 49,
+      "gender": "Female",
+      "bmi": 23.7,
+      "location": "Birmingham"
+    },
+    "clinicalScores": {
+      "oxfordScore": 34,
+      "eq5d": 0.5,
+      "painVas": 7
+    },
+    "jointSite": "Knee",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-9003",
+    "claimNumber": "CLM-5003",
+    "pathway": "ABC",
+    "claim": "closed",
+    "openedDate": "2026-05-13",
+    "closedDate": "2026-05-31",
+    "closureOutcome": "declined",
+    "referralSource": "NHS",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-11",
+      "triageDate": "2026-05-13",
+      "listingDate": null,
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 3500,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Completed Physiotherapy Course",
+        "date": "2026-05-26",
+        "outcome": "Full Recovery"
+      }
+    ],
+    "abcPathwayComplete": true,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 63,
+      "gender": "Male",
+      "bmi": 22,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 28,
+      "eq5d": 0.87,
+      "painVas": 5
+    },
+    "jointSite": "Knee",
+    "jointSide": "Right"
+  },
+  {
+    "memberNumber": "MBR-9004",
+    "claimNumber": "CLM-5004",
+    "pathway": "ABC",
+    "claim": "closed",
+    "openedDate": "2026-05-12",
+    "closedDate": "2026-05-30",
+    "closureOutcome": "completed",
+    "referralSource": "Private GP",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-10",
+      "triageDate": "2026-05-12",
+      "listingDate": null,
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 4000,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Clinical Consultation",
+        "date": "2026-05-11",
+        "outcome": "Ordered MRI"
+      },
+      {
+        "treatment": "Diagnostic MRI Scan",
+        "date": "2026-05-21",
+        "outcome": "Clear"
+      }
+    ],
+    "abcPathwayComplete": true,
+    "referralIntoPMI": true,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 73,
+      "gender": "Male",
+      "bmi": 28.2,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 23,
+      "eq5d": 0.32,
+      "painVas": 4
+    },
+    "jointSite": "Knee",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-9005",
+    "claimNumber": "CLM-5005",
+    "pathway": "PMI",
+    "claim": "closed",
+    "openedDate": "2026-05-11",
+    "closedDate": "2026-06-03",
+    "closureOutcome": "completed",
+    "referralSource": "NHS",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "hospital": "Hospital A",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-09",
+      "triageDate": "2026-05-11",
+      "listingDate": "2026-05-21",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 4500,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Initial Consultation",
+        "date": "2026-05-16",
+        "outcome": "Proceeded"
+      }
+    ],
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 44,
+      "gender": "Female",
+      "bmi": 28.8,
+      "location": "Leeds"
+    },
+    "clinicalScores": {
+      "oxfordScore": 39,
+      "eq5d": 0.97,
+      "painVas": 8
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Bilateral"
+  },
+  {
+    "memberNumber": "MBR-9006",
+    "claimNumber": "CLM-5006",
+    "pathway": "PMI",
+    "claim": "closed",
+    "openedDate": "2026-05-10",
+    "closedDate": "2026-06-02",
+    "closureOutcome": "declined",
+    "referralSource": "Private GP",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "hospital": "Hospital A",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-08",
+      "triageDate": "2026-05-10",
+      "listingDate": "2026-05-20",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 5000,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Initial Consultation",
+        "date": "2026-05-15",
+        "outcome": "Proceeded"
+      }
+    ],
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 44,
+      "gender": "Female",
+      "bmi": 29,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 29,
+      "eq5d": 0.09,
+      "painVas": 5
+    },
+    "jointSite": "Spine",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-9007",
+    "claimNumber": "CLM-5007",
+    "pathway": "PMI",
+    "claim": "closed",
+    "openedDate": "2026-05-09",
+    "closedDate": "2026-06-01",
+    "closureOutcome": "completed",
+    "referralSource": "NHS",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "hospital": "Hospital A",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 1,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-07",
+      "triageDate": "2026-05-09",
+      "listingDate": "2026-05-19",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 5500,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Initial Consultation",
+        "date": "2026-05-14",
+        "outcome": "Proceeded"
+      }
+    ],
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 49,
+      "gender": "Male",
+      "bmi": 20.8,
+      "location": "Manchester"
+    },
+    "clinicalScores": {
+      "oxfordScore": 35,
+      "eq5d": 0.06,
+      "painVas": 5
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-9008",
+    "claimNumber": "CLM-5008",
+    "pathway": "PMI",
+    "claim": "closed",
+    "openedDate": "2026-05-08",
+    "closedDate": "2026-05-31",
+    "closureOutcome": "completed",
+    "referralSource": "Private GP",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "hospital": "Hospital A",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 2,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-06",
+      "triageDate": "2026-05-08",
+      "listingDate": "2026-05-18",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6000,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Initial Consultation",
+        "date": "2026-05-13",
+        "outcome": "Proceeded"
+      }
+    ],
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 33,
+      "gender": "Male",
+      "bmi": 33.5,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 25,
+      "eq5d": 0.77,
+      "painVas": 2
+    },
+    "jointSite": "Shoulder",
+    "jointSide": "Left"
+  },
+  {
+    "memberNumber": "MBR-9009",
+    "claimNumber": "CLM-5009",
+    "pathway": "PMI",
+    "claim": "closed",
+    "openedDate": "2026-05-07",
+    "closedDate": "2026-05-30",
+    "closureOutcome": "declined",
+    "referralSource": "NHS",
+    "awaiting": "completed",
+    "currentStatus": "Case Finalized",
+    "hospital": "Hospital A",
+    "medicalHistory": "Historical MSK record.",
+    "comorbiditiesCount": 0,
+    "pathwayMetrics": {
+      "referralDate": "2026-05-05",
+      "triageDate": "2026-05-07",
+      "listingDate": "2026-05-17",
+      "daysOnWaitlist": 15,
+      "isCompliantPath": true,
+      "nonComplianceReason": null
+    },
+    "estimatedCosts": 6500,
+    "leadSurgeon": {
+      "name": "Dr. Historical",
+      "specialty": "Orthopaedics",
+      "grade": "Consultant"
+    },
+    "treatmentHistory": [
+      {
+        "treatment": "Initial Consultation",
+        "date": "2026-05-12",
+        "outcome": "Proceeded"
+      }
+    ],
+    "abcPathwayComplete": false,
+    "referralIntoPMI": false,
+    "daysWaiting": 0,
+    "presentingComplaint": "Archived issue",
+    "demographics": {
+      "age": 45,
+      "gender": "Female",
+      "bmi": 30,
+      "location": "London"
+    },
+    "clinicalScores": {
+      "oxfordScore": 36,
+      "eq5d": 0.38,
+      "painVas": 6
+    },
+    "jointSite": "Ankle",
+    "jointSide": "Right"
+  }
+]

@@ -1,0 +1,42 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Search Results</p>
+    <h1>Results for "{{ query }}"</h1>
+  </div>
+</section>
+
+<div class="card" *ngIf="!loading">
+  <div class="table-shell" *ngIf="results.length > 0">
+    <table>
+      <thead>
+        <tr>
+          <th>Member No.</th>
+          <th>Presenting Complaint</th>
+          <th>Procedure</th>
+          <th>Estimated Costs</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let member of results">
+          <td>{{ member.memberNumber }}</td>
+          <td>{{ member.presentingComplaint }}</td>
+          <td>{{ member.procedureAwaiting }}</td>
+          <td>{{ member.estimatedCosts | currency:'GBP' }}</td>
+          <td>
+            <span class="badge" [ngClass]="member.pathwayMetrics.isCompliantPath ? 'badge-success' : 'badge-danger'">
+              {{ member.pathwayMetrics.isCompliantPath ? 'Compliant' : 'Non-Compliant' }}
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div *ngIf="results.length === 0" class="empty-state">
+    No members found matching "{{ query }}".
+  </div>
+</div>
+
+<div class="card" *ngIf="loading">
+  <p>Searching...</p>
+</div>

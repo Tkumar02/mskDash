@@ -1,12 +1,23 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, ViewEncapsulation } from '@angular/core';
+import { RouterOutlet, RouterLink, RouterLinkActive, Router } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
+  encapsulation: ViewEncapsulation.None
 })
-export class App {
-  protected readonly title = signal('mskDash');
+export class AppComponent {
+  title = 'MSK Dashboard';
+
+  constructor(private router: Router) {}
+
+  onSearch(memberNo: string, claimNo: string): void {
+    if (memberNo && claimNo) {
+      this.router.navigate(['/search', memberNo, claimNo]);
+    } else {
+      alert('Please enter both Member Number and Claim Number');
+    }
+  }
 }

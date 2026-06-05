@@ -1,0 +1,175 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Hospital pathway</p>
+    <h1>PMI Hospital View</h1>
+    <p class="page-subtitle">Hospital-level performance and pathway demand monitoring.</p>
+  </div>
+</section>
+
+<!-- Hospital Performance Cards - Multi-select enabled -->
+<div class="card-header" style="margin-bottom: 0.5rem;">
+  <p class="eyebrow">Hospital Performance (Select to Filter Status below)</p>
+</div>
+<div class="stats-grid">
+  <div class="stat-card stat-card-clickable" *ngFor="let hosp of hospitals" 
+       (click)="toggleHospital(hosp)" 
+       [class.active-card]="isHospitalSelected(hosp.id)">
+    <div class="stat-label">{{ hosp.name }}</div>
+    <div class="stat-value">{{ hosp.totalMembers }}</div>
+    <div class="stat-meta">
+      <div>Non-compliant: <strong>{{ hosp.nonCompliantPercentage }}%</strong></div>
+      <div>Data Outstanding: <strong>{{ hosp.dataOutstandingPercentage }}%</strong></div>
+    </div>
+  </div>
+</div>
+
+<div class="card-header" style="margin-top: 2rem; margin-bottom: 0.5rem;">
+  <p class="eyebrow">Filtered Pathway Status</p>
+  <p class="card-subtitle" *ngIf="selectedHospitalIds.size === 0" style="color: var(--danger-color)">
+    Please select one or more hospitals above to view status breakdown.
+  </p>
+</div>
+
+<div class="stats-grid" *ngIf="selectedHospitalIds.size > 0">
+  <div class="stat-card stat-card-clickable" (click)="toggleView('consultation')" [class.active-card]="showView === 'consultation'">
+    <div class="stat-label">Awaiting Consultation</div>
+    <div class="stat-value">{{ getFilteredMembers('consultation').length | number }}</div>
+    <div class="stat-meta">Click to view breakdown</div>
+  </div>
+  <div class="stat-card stat-card-clickable" (click)="toggleView('diagnostic')" [class.active-card]="showView === 'diagnostic'">
+    <div class="stat-label">Awaiting Diagnostic</div>
+    <div class="stat-value">{{ getFilteredMembers('diagnostic').length | number }}</div>
+    <div class="stat-meta">Click to view breakdown</div>
+  </div>
+  <div class="stat-card stat-card-clickable" (click)="toggleView('procedure')" [class.active-card]="showView === 'procedure'">
+    <div class="stat-label">Awaiting Procedure</div>
+    <div class="stat-value">{{ getFilteredMembers('procedure').length | number }}</div>
+    <div class="stat-meta">Click to view breakdown</div>
+  </div>
+  <div class="stat-card stat-card-clickable" (click)="toggleView('followup')" [class.active-card]="showView === 'followup'">
+    <div class="stat-label">Awaiting Follow-up</div>
+    <div class="stat-value">{{ getFilteredMembers('followup').length | number }}</div>
+    <div class="stat-meta">Click to view breakdown</div>
+  </div>
+</div>
+
+<!-- Drill-down Member Lists -->
+<div *ngIf="showView !== 'none'">
+  <app-member-list 
+    [members]="getFilteredMembers(showView)" 
+    [title]="'Filtered Members'" 
+    (memberSelected)="selectMember($event)">
+  </app-member-list>
+</div>
+
+<!-- Patient Detailed History Section -->
+<div class="card" *ngIf="selectedMember" id="member-detail" style="margin-top: 2rem; border-top: 4px solid var(--accent-color);">
+  <div class="card-header">
+    <div>
+      <p class="eyebrow">Comprehensive Patient Metrics</p>
+      <h2 class="card-title">Member: {{ selectedMember.memberNumber }} | Claim: {{ selectedMember.claimNumber }}</h2>
+    </div>
+    <button class="status-pill" (click)="closeMemberDetail()">Close Detail</button>
+  </div>
+  
+  <div class="hero-grid">
+    <!-- Clinical & History Column -->
+    <div class="command-panel">
+      <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 2rem;">
+        <div class="stat-card" style="padding: 1rem;">
+          <div class="stat-label">Joint Detail</div>
+          <div class="stat-value" style="font-size: 1.2rem;">{{ selectedMember.jointSide }} {{ selectedMember.jointSite }}</div>
+          <div class="stat-meta">{{ selectedMember.procedureName }}</div>
+        </div>
+        <div class="stat-card" style="padding: 1rem;">
+          <div class="stat-label">Comorbidities</div>
+          <div class="stat-value" style="font-size: 1.2rem;">{{ selectedMember.comorbiditiesCount }}</div>
+          <div class="stat-meta">Condition count</div>
+        </div>
+        <div class="stat-card" style="padding: 1rem;">
+          <div class="stat-label">Wait Time</div>
+          <div class="stat-value" style="font-size: 1.2rem;">{{ selectedMember.pathwayMetrics.daysOnWaitlist }}</div>
+          <div class="stat-meta">Days on list</div>
+        </div>
+      </div>
+
+      <div class="panel-topline">Demographics & Vitals</div>
+      <div class="risk-grid" style="margin-bottom: 2rem;" *ngIf="selectedMember.demographics">
+        <div><span>Age</span> <strong>{{ selectedMember.demographics.age }}</strong></div>
+        <div><span>Gender</span> <strong>{{ selectedMember.demographics.gender }}</strong></div>
+        <div><span>BMI</span> <strong>{{ selectedMember.demographics.bmi }}</strong></div>
+        <div><span>Location</span> <strong>{{ selectedMember.demographics.location }}</strong></div>
+      </div>
+
+      <div class="panel-topline">Clinical Severity Scores</div>
+      <div class="risk-grid" style="margin-bottom: 2rem;" *ngIf="selectedMember.clinicalScores">
+        <div><span>Oxford Score</span> <strong>{{ selectedMember.clinicalScores.oxfordScore }}/48</strong></div>
+        <div><span>EQ-5D</span> <strong>{{ selectedMember.clinicalScores.eq5d }}</strong></div>
+        <div><span>Pain VAS</span> <strong>{{ selectedMember.clinicalScores.painVas }}/10</strong></div>
+      </div>
+
+      <div class="panel-topline">Medical History</div>
+      <p style="margin-bottom: 2rem;">{{ selectedMember.medicalHistory }}</p>
+      
+      <div class="panel-topline">Previous Treatments</div>
+      <div class="table-shell">
+        <table>
+          <thead>
+            <tr>
+              <th>Treatment</th>
+              <th>Date</th>
+              <th>Outcome</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let history of selectedMember.treatmentHistory">
+              <td>{{ history.treatment }}</td>
+              <td>{{ history.date | date }}</td>
+              <td>{{ history.outcome }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Pathway & Lead Column -->
+    <div class="risk-panel">
+      <div class="eyebrow">Financial Exposure</div>
+      <div class="risk-value">{{ selectedMember.estimatedCosts | currency:'GBP' }}</div>
+      <div class="stat-meta" style="color: #93c5fd">Claim accrual to date</div>
+      
+      <div class="panel-topline" style="margin-top: 2rem; color: #93c5fd;">Pathway Timeline</div>
+      <div class="risk-grid">
+        <div><span>Referral</span> <strong>{{ selectedMember.pathwayMetrics.referralDate | date:'mediumDate' }}</strong></div>
+        <div><span>Triage</span> <strong>{{ selectedMember.pathwayMetrics.triageDate | date:'mediumDate' }}</strong></div>
+        <div *ngIf="selectedMember.pathwayMetrics.listingDate">
+          <span>Listed</span> <strong>{{ selectedMember.pathwayMetrics.listingDate | date:'mediumDate' }}</strong>
+        </div>
+      </div>
+
+      <div class="panel-topline" style="margin-top: 2rem; color: #93c5fd;">Compliance Status</div>
+      <div class="risk-grid">
+        <div>
+          <span>Status</span>
+          <strong [style.color]="selectedMember.pathwayMetrics.isCompliantPath ? '#4ade80' : '#f87171'">
+            {{ selectedMember.pathwayMetrics.isCompliantPath ? 'Compliant' : 'Non-Compliant' }}
+          </strong>
+        </div>
+        <div *ngIf="!selectedMember.pathwayMetrics.isCompliantPath">
+          <span>Reason</span>
+          <strong>{{ selectedMember.pathwayMetrics.nonComplianceReason }}</strong>
+        </div>
+      </div>
+
+      <div class="panel-topline" style="margin-top: 2rem; color: #93c5fd;">Lead Surgeon</div>
+      <div *ngIf="selectedMember.leadSurgeon">
+        <div style="font-size: 1.1rem; font-weight: 700;">{{ selectedMember.leadSurgeon.name }}</div>
+        <div style="color: #93c5fd; font-size: 0.9rem;">{{ selectedMember.leadSurgeon.grade }} - {{ selectedMember.leadSurgeon.specialty }}</div>
+      </div>
+      
+      <div class="panel-topline" style="margin-top: 2rem; color: #93c5fd;">Current Facility</div>
+      <div style="font-size: 1.1rem; font-weight: 700;">{{ selectedMember.hospital }}</div>
+      <div style="color: #93c5fd; font-size: 0.9rem;">{{ selectedMember.pathway }} Pathway Assigned</div>
+    </div>
+  </div>
+</div>

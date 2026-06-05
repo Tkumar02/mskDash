@@ -1,0 +1,39 @@
+<div class="card">
+  <div class="card-header">
+    <div>
+      <div class="card-title">{{ title }}</div>
+      <p class="card-subtitle">{{ members.length }} members in this view</p>
+    </div>
+  </div>
+  <div class="table-shell" *ngIf="members.length > 0">
+    <table>
+      <thead>
+        <tr>
+          <th>Member No.</th>
+          <th>Comorbidities</th>
+          <th>Pathway Status</th>
+          <th *ngIf="members[0].procedureAwaiting">Awaiting Procedure</th>
+          <th>Days Waiting</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let member of members" (click)="selectMember(member)" class="clickable-row">
+          <td><strong>{{ member.memberNumber }}</strong></td>
+          <td>{{ member.comorbiditiesCount }}</td>
+          <td>
+            <span class="badge" [ngClass]="member.pathwayMetrics.isCompliantPath ? 'badge-success' : 'badge-danger'">
+              {{ member.pathwayMetrics.isCompliantPath ? 'Compliant' : 'Non-Compliant' }}
+            </span>
+          </td>
+          <td *ngIf="member.procedureAwaiting">{{ member.procedureAwaiting }}</td>
+          <td>{{ member.daysWaiting }} days</td>
+          <td><button class="status-pill">View History</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div *ngIf="members.length === 0" class="empty-state">
+    No members found for this view.
+  </div>
+</div>

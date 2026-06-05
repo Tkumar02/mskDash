@@ -1,0 +1,88 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Claims lifecycle</p>
+    <h1>Claims Breakdown</h1>
+    <p class="page-subtitle">Open claim demand and closed cases derived from patients.json.</p>
+  </div>
+</section>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">Open Claims</div>
+    <div class="stat-value">{{ openClaimCount | number }}</div>
+    <div class="stat-meta">Members still active in pathway</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Closed Claims</div>
+    <div class="stat-value">{{ closedClaimCount | number }}</div>
+    <div class="stat-meta">Completed or declined cases</div>
+  </div>
+</div>
+
+<div class="card" *ngFor="let dist of distributions">
+  <div class="card-header">
+    <div>
+      <div class="card-title">{{ dist.source }}</div>
+      <p class="card-subtitle">{{ dist.count | number }} open claims from this source</p>
+    </div>
+    <span class="badge badge-neutral">Source total</span>
+  </div>
+  <div class="table-shell">
+    <table>
+      <thead>
+        <tr>
+          <th>Destination Pathway</th>
+          <th>Member Count</th>
+          <th>% of Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let dest of dist.destinations">
+          <td><strong>{{ dest.destination }}</strong></td>
+          <td>{{ dest.count | number }}</td>
+          <td>{{ (dest.count / dist.count) | percent }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div>
+      <div class="card-title">Closed Cases</div>
+      <p class="card-subtitle">Recently closed claims with pathway, outcome, and dates.</p>
+    </div>
+    <span class="badge badge-neutral">{{ closedClaims.length | number }} closed</span>
+  </div>
+  <div class="table-shell">
+    <table>
+      <thead>
+        <tr>
+          <th>Claim No.</th>
+          <th>Member No.</th>
+          <th>Pathway</th>
+          <th>Outcome</th>
+          <th>Opened</th>
+          <th>Closed</th>
+          <th>Complaint</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let claim of closedClaims">
+          <td><strong>{{ claim.claimNumber }}</strong></td>
+          <td>{{ claim.memberNumber }}</td>
+          <td>{{ claim.pathway === 'PMI' ? 'Hospital' : 'ABC' }}</td>
+          <td>
+            <span class="badge" [ngClass]="claim.closureOutcome === 'completed' ? 'badge-success' : 'badge-danger'">
+              {{ claim.closureOutcome || 'closed' }}
+            </span>
+          </td>
+          <td>{{ claim.openedDate | date }}</td>
+          <td>{{ claim.closedDate | date }}</td>
+          <td>{{ claim.presentingComplaint }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

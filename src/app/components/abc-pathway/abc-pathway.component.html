@@ -1,0 +1,110 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Clinical pathway</p>
+    <h1>ABC Pathway Monitoring</h1>
+    <p class="page-subtitle">Demand across triage, physio, consultation, and diagnostics.</p>
+  </div>
+</section>
+
+<div class="stats-grid" *ngIf="stats">
+  <div class="stat-card stat-card-clickable" (click)="toggleDrilldown('physio')" [class.active-card]="activeDrilldown === 'physio'">
+    <div class="stat-label">Awaiting Physio</div>
+    <div class="stat-value">{{ stats.awaitingPhysio | number }}</div>
+    <div class="stat-meta">Click for history</div>
+  </div>
+  <div class="stat-card stat-card-clickable" (click)="toggleDrilldown('consultation')" [class.active-card]="activeDrilldown === 'consultation'">
+    <div class="stat-label">Awaiting Consultation</div>
+    <div class="stat-value">{{ stats.awaitingConsultation | number }}</div>
+    <div class="stat-meta">Click for history</div>
+  </div>
+  <div class="stat-card stat-card-clickable" (click)="toggleDrilldown('diagnostic')" [class.active-card]="activeDrilldown === 'diagnostic'">
+    <div class="stat-label">Awaiting Diagnostic</div>
+    <div class="stat-value">{{ stats.awaitingDiagnostic | number }}</div>
+    <div class="stat-meta">Click for history</div>
+  </div>
+</div>
+
+<!-- Physio Drill-down -->
+<div class="card" *ngIf="activeDrilldown === 'physio' && stats">
+  <div class="card-header">
+    <h2 class="card-title">Physio Cohort Analytics</h2>
+  </div>
+  <div class="hero-grid">
+    <div class="command-panel" style="display: flex; align-items: center; gap: 2rem;">
+      <div class="pie-chart" [ngStyle]="getDrilldownPieStyles(stats.physioDrilldown)"></div>
+      <div class="chart-legend">
+        <div class="legend-item"><span class="dot" style="background: var(--secondary-color)"></span> {{ stats.physioDrilldown.segment1Label }}: <strong>{{ stats.physioDrilldown.segment1Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: #14b8a6"></span> {{ stats.physioDrilldown.segment2Label }}: <strong>{{ stats.physioDrilldown.segment2Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: var(--accent-color)"></span> {{ stats.physioDrilldown.segment3Label }}: <strong>{{ stats.physioDrilldown.segment3Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: #e2e8f0"></span> {{ stats.physioDrilldown.noneLabel }}: <strong>{{ stats.physioDrilldown.noneCount }}</strong></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Consultation Drill-down -->
+<div class="card" *ngIf="activeDrilldown === 'consultation' && stats">
+  <div class="card-header">
+    <h2 class="card-title">Consultation Cohort Analytics</h2>
+  </div>
+  <div class="hero-grid">
+    <div class="command-panel" style="display: flex; align-items: center; gap: 2rem;">
+      <div class="pie-chart" [ngStyle]="getDrilldownPieStyles(stats.consultationDrilldown)"></div>
+      <div class="chart-legend">
+        <div class="legend-item"><span class="dot" style="background: var(--secondary-color)"></span> {{ stats.consultationDrilldown.segment1Label }}: <strong>{{ stats.consultationDrilldown.segment1Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: #14b8a6"></span> {{ stats.consultationDrilldown.segment2Label }}: <strong>{{ stats.consultationDrilldown.segment2Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: var(--accent-color)"></span> {{ stats.consultationDrilldown.segment3Label }}: <strong>{{ stats.consultationDrilldown.segment3Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: #e2e8f0"></span> {{ stats.consultationDrilldown.noneLabel }}: <strong>{{ stats.consultationDrilldown.noneCount }}</strong></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Diagnostic Drill-down -->
+<div class="card" *ngIf="activeDrilldown === 'diagnostic' && stats">
+  <div class="card-header">
+    <h2 class="card-title">Diagnostic Cohort Analytics</h2>
+  </div>
+  <div class="hero-grid">
+    <div class="command-panel" style="display: flex; align-items: center; gap: 2rem;">
+      <div class="pie-chart" [ngStyle]="getDrilldownPieStyles(stats.diagnosticDrilldown)"></div>
+      <div class="chart-legend">
+        <div class="legend-item"><span class="dot" style="background: var(--secondary-color)"></span> {{ stats.diagnosticDrilldown.segment1Label }}: <strong>{{ stats.diagnosticDrilldown.segment1Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: #14b8a6"></span> {{ stats.diagnosticDrilldown.segment2Label }}: <strong>{{ stats.diagnosticDrilldown.segment2Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: var(--accent-color)"></span> {{ stats.diagnosticDrilldown.segment3Label }}: <strong>{{ stats.diagnosticDrilldown.segment3Count }}</strong></div>
+        <div class="legend-item"><span class="dot" style="background: #e2e8f0"></span> {{ stats.diagnosticDrilldown.noneLabel }}: <strong>{{ stats.diagnosticDrilldown.noneCount }}</strong></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card" *ngIf="stats">
+  <div class="card-header">
+    <div>
+      <div class="card-title">Completions & Outcomes</div>
+      <p class="card-subtitle">Completed events and onward PMI referrals by period.</p>
+    </div>
+  </div>
+  <div class="table-shell">
+    <table>
+      <thead>
+        <tr>
+          <th>Period</th>
+          <th>Physio</th>
+          <th>Consultation</th>
+          <th>Diagnostics</th>
+          <th>PMI Referrals</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of stats.completedLastDays">
+          <td><strong>Last {{ item.days }} Days</strong></td>
+          <td>{{ item.physio | number }}</td>
+          <td>{{ item.consultation | number }}</td>
+          <td>{{ item.diagnostics | number }}</td>
+          <td><span class="badge badge-warning">{{ item.referredToPmi | number }}</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
